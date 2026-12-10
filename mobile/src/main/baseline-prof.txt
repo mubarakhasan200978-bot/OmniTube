@@ -2,7 +2,7 @@
 # Filtered app startup + local player-initializer coverage, not the live watch/network journey.
 # No fixture-only activity rules; no startup-layout profile is derived from this fixture.
 # Original generated SHA-256: e770425ffeec1d26fe59160924603db5038a26ead7a2a965e7f82c5520b9280e
-# Reproduce and validate: macrobenchmark/README.md; docs/mobile-port/STARTUP-SPEED-2026-09-07.md
+# Generated profile data retained from the upstream source project.
 
 Lcom/liskovsoft/googlecommon/common/helpers/DefaultHeaders;
 SPLcom/liskovsoft/googlecommon/common/helpers/DefaultHeaders;-><clinit>()V

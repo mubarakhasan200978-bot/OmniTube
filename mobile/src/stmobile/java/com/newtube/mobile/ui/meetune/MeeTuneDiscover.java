@@ -289,7 +289,7 @@ public final class MeeTuneDiscover extends MobileActivity implements HomePreview
             MusicApi.Item song = current();
             if (song != null) MeeTuneLibrary.addSheet(this, song);
         });
-        ImageView full = button(R.drawable.ic_meetune_mark, 48, 24); // MeeTune's mark, white like the rest: its player
+        ImageView full = button(R.drawable.ic_omnitube_logo, 48, 24);
         full.setContentDescription(getString(R.string.meetune_discover_open));
         full.setOnClickListener(v -> openInPlayer());
         for (View b : new View[] {mLike, add, full}) {

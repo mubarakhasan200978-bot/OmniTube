@@ -424,10 +424,7 @@ public class MobilePlaybackService extends Service {
                 new NotificationContextWrapper(this), NOTIFICATION_ID, CHANNEL_ID)
                 .setChannelNameResourceId(R.string.mobile_playback_channel_name)
                 .setChannelDescriptionResourceId(R.string.mobile_playback_channel_desc)
-                // The picked app icon's mark, as the new-uploads notifications show it; the default keeps its play glyph.
-                .setSmallIconResourceId(com.newtube.mobile.ui.common.AppIcon.DEFAULT.equals(
-                        com.newtube.mobile.ui.common.AppIcon.current(this)) ? R.drawable.ic_notification_play
-                        : com.newtube.mobile.ui.common.AppIcon.mark(this))
+                .setSmallIconResourceId(R.drawable.ic_notification)
                 .setMediaDescriptionAdapter(new PlayerNotificationManager.MediaDescriptionAdapter() {
                     @Override
                     public CharSequence getCurrentContentTitle(Player player) {

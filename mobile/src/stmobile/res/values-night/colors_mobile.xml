@@ -3,7 +3,8 @@
     <!-- NEWTUBE(theme): the dark palette - exactly the values the app shipped before the Theme
          setting, moved here from values/ (which now holds the light ones). Only the colours that
          differ between the themes are listed; see values/colors_mobile.xml for what they're for. -->
-    <color name="mobile_color_cast_active">#64D2FF</color>
+    <color name="mobile_color_cast_active">#A5B4FC</color>
+    <color name="mobile_player_cast_active">#A5B4FC</color>
     <!-- MEETUBE(amoled): pages are true black - an AMOLED pixel showing #000 is off. -->
     <color name="mobile_color_background">#000000</color>
     <color name="mobile_color_surface">#1C1C21</color>
@@ -12,7 +13,7 @@
     <color name="mobile_color_placeholder">#1C1C21</color>
     <!-- NEWTUBE(motion): the light that sweeps over skeleton blocks (ShimmerLinearLayout). -->
     <color name="mobile_color_skeleton_highlight">#2C2C32</color>
-    <color name="mobile_color_link">#64D2FF</color>
+    <color name="mobile_color_link">#A5B4FC</color>
     <color name="mobile_color_divider">#1FFFFFFF</color>
     <color name="mobile_color_pill">#1FFFFFFF</color>
     <color name="mobile_color_subscribed_button">#2C2C32</color>
@@ -60,15 +61,15 @@
     <color name="meetube_glass_sheen">#1AFFFFFF</color>
     <color name="meetube_glass_selected">#24FFFFFF</color>
     <color name="meetube_nav_inactive">#ADFFFFFF</color>
-    <color name="meetube_nav_bloom_plain">#FFFFFFFF</color>
+    <color name="meetube_nav_bloom_plain">#66A5B4FC</color>
     <!-- MEETUBE(glass): the frosted top bar - the page colour at ~75%. -->
     <color name="meetube_bar_tint">#B8000000</color>
     <color name="meetube_switch_off">#3A3A3F</color>
-    <color name="splash_tile_top">#29FFFFFF</color>
-    <color name="splash_tile_bottom">#08FFFFFF</color>
+    <color name="splash_tile_top">#3D4F46E5</color>
+    <color name="splash_tile_bottom">#2BE11D48</color>
     <color name="splash_rim_lit">#CCFFFFFF</color>
-    <color name="splash_rim_dim">#0FFFFFFF</color>
-    <color name="splash_rim_far">#52FFFFFF</color>
+    <color name="splash_rim_dim">#224F46E5</color>
+    <color name="splash_rim_far">#55E11D48</color>
     <color name="splash_sheen">#80FFFFFF</color>
     <color name="mobile_watch_fab_shadow">#FF000000</color>
     <color name="mobile_color_widget_tile">#1FFFFFFF</color>

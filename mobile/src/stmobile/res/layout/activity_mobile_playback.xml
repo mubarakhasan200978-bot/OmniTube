@@ -222,7 +222,7 @@
                         android:contentDescription="@string/mobile_player_open_meetune"
                         android:padding="13dp"
                         android:scaleType="fitCenter"
-                        android:src="@drawable/ic_meetune_mark"
+                        android:src="@drawable/ic_omnitube_logo"
                         android:tint="@color/mobile_player_on_video"
                         android:visibility="gone" />
 

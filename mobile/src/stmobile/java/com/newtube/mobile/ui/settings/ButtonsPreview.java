@@ -484,7 +484,7 @@ final class ButtonsPreview extends View {
         button(canvas, R.drawable.ic_mobile_cast, right - 2 * step, y, 24, 20, "mobile_player_cast",
                 R.string.mobile_cast_button, "mobile_player_cast");
         if (!com.newtube.mobile.ui.meetune.MeeTune.off(getContext())) { // MeeTune off: no button to set
-            button(canvas, R.drawable.ic_meetune_mark, right - 3 * step, y, 24, 20, "mobile_player_meetune",
+            button(canvas, R.drawable.ic_omnitube_logo, right - 3 * step, y, 24, 20, "mobile_player_meetune",
                     R.string.mobile_player_open_meetune, "mobile_player_meetune"); // songs only (#417)
         }
     }

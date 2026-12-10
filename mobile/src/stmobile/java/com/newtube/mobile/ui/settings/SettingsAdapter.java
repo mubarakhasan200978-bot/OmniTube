@@ -223,11 +223,10 @@ final class SettingsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
         void bind(SettingsRow row, Listener listener) {
             if (row.icon != 0) {
                 icon.setImageResource(row.icon);
-                // The coffee badge keeps its own colours; every other icon takes the row tint.
                 if (mIconTint == null) {
                     mIconTint = icon.getImageTintList();
                 }
-                icon.setImageTintList(row.icon == R.drawable.ic_settings_coffee ? null : mIconTint);
+                icon.setImageTintList(mIconTint);
                 icon.setVisibility(View.VISIBLE);
             } else {
                 icon.setVisibility(View.GONE);

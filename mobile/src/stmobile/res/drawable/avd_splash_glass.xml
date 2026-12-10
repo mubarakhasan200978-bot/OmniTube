@@ -55,8 +55,9 @@
                 android:translateX="-8">
                 <path
                     android:name="play_path"
+                    android:fillType="evenOdd"
                     android:fillAlpha="0"
-                    android:fillColor="#FFFF453A"
+                    android:fillColor="#FFFFFFFF"
                     android:pathData="@string/splash_play_path" />
             </group>
             <group android:name="glass">

@@ -162,7 +162,7 @@ public final class SettingsPages {
     private static Page root(Context context) {
         List<SettingsRow> rows = new ArrayList<>();
 
-        // MEETUBE: no account or coffee rows here - the You tab switches accounts, About thanks.
+        // The You tab switches accounts; source credits live in About.
         rows.add(SettingsRow.header(context.getString(R.string.mobile_settings_group_app)));
         rows.add(SettingsRow.page(R.drawable.ic_settings_general, context.getString(R.string.mobile_settings_general),
                 context.getString(R.string.mobile_settings_general_summary), GENERAL));
@@ -298,7 +298,7 @@ public final class SettingsPages {
     }
 
     /**
-     * MEETUBE(about): a look at MeeTube TV at the bottom of About. The card leans with the phone and the
+     * OmniTube TV at the bottom of About. The card leans with the phone and the
      * screenshot, a little zoomed, pans inside its rounded window. The button opens Install on TV.
      */
     private static android.view.View tvTeaser(@NonNull android.view.ViewGroup parent, @NonNull SettingsAdapter.Listener page) {
@@ -325,8 +325,7 @@ public final class SettingsPages {
     }
 
     /**
-     * MEETUBE(about): who makes MeeTube - the GitHub photo, name and handle (each opens the profile),
-     * the coffee pill, and Star, Share and Send log as glass buttons.
+     * About's author card, with the GitHub profile, Star, Share and Send log actions.
      */
     private static android.view.View aboutCard(@NonNull android.view.ViewGroup parent, @NonNull SettingsAdapter.Listener page) {
         Context context = parent.getContext();
@@ -338,12 +337,11 @@ public final class SettingsPages {
         }
         card.findViewById(R.id.about_avatar).setContentDescription(context.getString(R.string.mobile_about_made_by,
                 context.getString(R.string.mobile_about_dev_name)));
-        card.findViewById(R.id.about_coffee).setOnClickListener(v -> CoffeeSheet.show(context));
         card.findViewById(R.id.about_star).setOnClickListener(v -> AboutShareRows.star(context));
         card.findViewById(R.id.about_share).setOnClickListener(v -> AboutShareRows.share(context));
         card.findViewById(R.id.about_log).setOnClickListener(v -> com.newtube.mobile.ui.common.ReportForm.show(context));
         ((android.widget.TextView) card.findViewById(R.id.about_terminal)).setText(androidx.core.text.HtmlCompat.fromHtml(
-                context.getString(R.string.mobile_about_coffee_note), androidx.core.text.HtmlCompat.FROM_HTML_MODE_LEGACY));
+                context.getString(R.string.mobile_about_open_source_note), androidx.core.text.HtmlCompat.FROM_HTML_MODE_LEGACY));
         // A view animation, not an animator: it only runs while the card is drawn.
         android.view.animation.AlphaAnimation blink = new android.view.animation.AlphaAnimation(1f, 0f);
         blink.setDuration(1060);
@@ -352,7 +350,7 @@ public final class SettingsPages {
         card.findViewById(R.id.about_cursor).startAnimation(blink);
         TiltParallax.attach((android.view.ViewGroup) card, card.findViewById(R.id.about_avatar), card.findViewById(R.id.about_name),
                 card.findViewById(R.id.about_handle), card.findViewById(R.id.about_terminal_box),
-                card.findViewById(R.id.about_coffee), card.findViewById(R.id.about_buttons));
+                card.findViewById(R.id.about_buttons));
         return card;
     }
 }

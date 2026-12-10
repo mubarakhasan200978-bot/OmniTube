@@ -9,7 +9,7 @@
             android:viewportWidth="240"
             android:viewportHeight="240">
             <group android:name="pill" android:pivotX="120" android:pivotY="120" android:scaleX="0.58">
-                <path android:name="pill_path" android:pathData="M92,82 L148,82 A38,38 0 0,1 148,158 L92,158 A38,38 0 0,1 92,82 Z"
+                <path android:name="pill_path" android:pathData="@string/splash_tile_path"
                     android:fillAlpha="0" android:strokeAlpha="0" android:strokeWidth="1.2">
                     <aapt:attr name="android:fillColor">
                         <gradient android:type="linear" android:startX="54" android:startY="82" android:endX="186" android:endY="158"
@@ -26,8 +26,8 @@
             </group>
             <group android:name="play" android:pivotX="128" android:pivotY="120" android:translateX="-8"
                 android:scaleX="0.46" android:scaleY="0.46">
-                <path android:name="play_path" android:pathData="@string/splash_play_path" android:fillAlpha="0"
-                    android:fillColor="#FFFF453A" />
+                <path android:name="play_path" android:fillType="evenOdd" android:pathData="@string/splash_play_path" android:fillAlpha="0"
+                    android:fillColor="#FFFFFFFF" />
             </group>
         </vector>
     </aapt:attr>

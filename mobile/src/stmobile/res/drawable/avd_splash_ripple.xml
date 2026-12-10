@@ -26,8 +26,8 @@
             </group>
             <group android:name="play" android:pivotX="128" android:pivotY="120" android:translateX="-8"
                 android:scaleX="0.66" android:scaleY="0.66">
-                <path android:name="play_path" android:pathData="@string/splash_play_path" android:fillAlpha="0"
-                    android:fillColor="#FFFF453A" />
+                <path android:name="play_path" android:fillType="evenOdd" android:pathData="@string/splash_play_path" android:fillAlpha="0"
+                    android:fillColor="#FFFFFFFF" />
             </group>
         </vector>
     </aapt:attr>

@@ -33,7 +33,7 @@ public class UpdateDownloadService extends Service implements AppUpdates.Listene
     private static final String CHANNEL_ID = "newtube_updates";
     private static final int PROGRESS_NOTIFICATION_ID = 0x4E5501;
     private static final int READY_NOTIFICATION_ID = 0x4E5502;
-    private static final String ACTION_CANCEL = "com.newtube.mobile.update.CANCEL";
+    private static final String ACTION_CANCEL = ".action.UPDATE_CANCEL";
     /** The system drops notification updates posted faster than a few per second. */
     private static final long NOTIFY_INTERVAL_MS = 1_000;
 
@@ -41,6 +41,10 @@ public class UpdateDownloadService extends Service implements AppUpdates.Listene
     private NotificationManager mNotifications;
     private boolean mForeground;
     private long mLastNotifyMs;
+
+    private String cancelAction() {
+        return getPackageName() + ACTION_CANCEL;
+    }
 
     /** From AppUpdates.download(), while the user is looking at the sheet (a foreground start). */
     static void start(Context context) {
@@ -97,7 +101,7 @@ public class UpdateDownloadService extends Service implements AppUpdates.Listene
         // startForeground() is an ANR-class crash on API 26+ - the Cancel action included.
         promote(buildProgressNotification());
 
-        if (intent != null && ACTION_CANCEL.equals(intent.getAction())) {
+        if (intent != null && cancelAction().equals(intent.getAction())) {
             mUpdates.cancelDownload();
         }
 
@@ -180,7 +184,7 @@ public class UpdateDownloadService extends Service implements AppUpdates.Listene
         long total = mUpdates.getDownloadTotal();
         int percent = total > 0 ? (int) Math.min(100, bytes * 100 / total) : -1;
 
-        Intent cancel = new Intent(this, UpdateDownloadService.class).setAction(ACTION_CANCEL);
+        Intent cancel = new Intent(this, UpdateDownloadService.class).setAction(cancelAction());
         int flags = PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE;
         PendingIntent cancelIntent = Build.VERSION.SDK_INT >= Build.VERSION_CODES.O
                 ? PendingIntent.getForegroundService(this, 0, cancel, flags)

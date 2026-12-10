@@ -38,7 +38,7 @@ import java.util.concurrent.TimeUnit;
  * MEETUBE(update notify): a new version is announced in the notification shade, also when the app
  * isn't opened. Every 12 hours (online, battery not low) this runs the same quiet manifest check as
  * Home's ({@link AppUpdates#checkIfDue}) and posts one notification per version; a tap opens the
- * update sheet. Follows Settings > About > Notify about updates. Not posted while MeeTube is on
+ * update sheet. Follows Settings > About > Notify about updates. Not posted while OmniTube is on
  * screen (Home's pop-up says it there) or once the user opened that version's sheet.
  */
 public class UpdateNotifyWorker extends Worker {
@@ -136,7 +136,7 @@ public class UpdateNotifyWorker extends Worker {
             context.getSystemService(NotificationManager.class).createNotificationChannel(channel);
         }
 
-        // Expanded: the newest release's first lines as bullets, then a soft coffee line
+        // Expanded: the newest release's first lines as bullets, then a neutral note.
         String text = context.getString(R.string.mobile_update_notify_text, version);
         StringBuilder big = new StringBuilder(text);
         ReleaseNotes newest = updates.getNewestNotes();

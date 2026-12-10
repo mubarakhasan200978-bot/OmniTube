@@ -37,8 +37,8 @@ public final class AppShortcuts {
     private static final String ACTION = "io.yash.meetube.action.SHORTCUT";
     private static final String EXTRA_TARGET = "target";
     private static final String SPLASH = "com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity";
-    /** Red of the app's heart. */
-    private static final int RED = 0xFFFF2D55;
+    /** Indigo brand tint for shortcut glyphs. */
+    private static final int BRAND_TINT = 0xFF4F46E5;
 
     @Nullable
     private static String sPending;
@@ -87,8 +87,8 @@ public final class AppShortcuts {
     }
 
     private static ShortcutInfoCompat meetune(Context context) {
-        return build(context, MEETUNE, R.string.meetune_name, IconCompat.createWithResource(context,
-                Build.VERSION.SDK_INT >= 26 ? R.mipmap.ic_meetune_shortcut : R.drawable.ic_meetune), 3);
+        return build(context, MEETUNE, R.string.meetune_name,
+                IconCompat.createWithResource(context, R.drawable.ic_omnitube_logo), 3);
     }
 
     private static Intent intent(Context context, String target) {
@@ -123,7 +123,7 @@ public final class AppShortcuts {
         Canvas canvas = new Canvas(bitmap);
         canvas.drawColor(Color.WHITE);
         Drawable d = ContextCompat.getDrawable(context, drawable).mutate();
-        d.setTint(RED);
+        d.setTint(BRAND_TINT);
         int inset = size * 34 / 108; // a 40dp glyph inside the 72dp safe zone
         d.setBounds(inset, inset, size - inset, size - inset);
         d.draw(canvas);

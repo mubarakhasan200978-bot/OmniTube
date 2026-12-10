@@ -41,12 +41,12 @@ import java.util.concurrent.CopyOnWriteArraySet;
 
 /**
  * NEWTUBE(seek bar): the player's seek bar, drawn the way YouTube's is. The owner's verdict on
- * media3's bar with chapters: "so many steps and in big red" - a 3 dp track squeezed between the
- * times, cut by a black notch per chapter, under a 14 dp red dot. Measured on YouTube 21.18: a 2 dp
- * track that becomes 3 dp while dragging; chapters as 2 dp transparent gaps (3 dp while dragging); a
- * 12 dp dot, 20 dp while dragging; played #FF0033 turning pink (#FF2791) over the last 40 dp before
- * the dot; white 70% buffered, white 20% unplayed. This bar keeps those proportions (the dragged dot
- * a little smaller) with a calmer buffered tone.
+ * media3's bar with chapters: a 3 dp track squeezed between the times, cut by a black notch per
+ * chapter, under a 14 dp crimson dot. Its geometry follows YouTube 21.18: a 2 dp track that becomes
+ * 3 dp while dragging; chapters as 2 dp transparent gaps (3 dp while dragging); a 12 dp dot, 20 dp
+ * while dragging; OmniTube crimson fading into magenta over the last 40 dp before the dot; white 70%
+ * buffered, white 20% unplayed. This bar keeps those proportions (the dragged dot a little smaller)
+ * with a calmer buffered tone.
  *
  * <p>Two resting states, animated between: shown (the controls are up: the whole track and the
  * dot) and hidden (portrait keeps only the played part as a line on the video's bottom edge, like
@@ -68,7 +68,7 @@ public class PlayerTimeBar extends View implements TimeBar {
         void onReleaseToCancel(boolean armed);
     }
 
-    static final int PLAYED_COLOR = 0xFFFF453A; // MEETUBE accent
+    static final int PLAYED_COLOR = 0xFFE11D48;
     static final int PLAYED_TAIL_COLOR = 0xFFFF2791;
     static final int BUFFERED_COLOR = 0x80FFFFFF;
     static final int UNPLAYED_COLOR = 0x33FFFFFF;

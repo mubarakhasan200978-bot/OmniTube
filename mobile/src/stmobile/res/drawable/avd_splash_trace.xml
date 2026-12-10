@@ -9,10 +9,10 @@
             android:viewportWidth="240"
             android:viewportHeight="240">
             <group android:pivotX="128" android:pivotY="120" android:translateX="-8" android:scaleX="0.72" android:scaleY="0.72">
-                <path android:name="outline" android:pathData="@string/splash_play_path" android:strokeColor="#FFFF453A"
+                <path android:name="outline" android:fillType="evenOdd" android:pathData="@string/splash_play_path" android:strokeColor="#FFFFFFFF"
                     android:strokeWidth="2.4" android:strokeLineJoin="round" android:trimPathEnd="0" />
-                <path android:name="fill" android:pathData="@string/splash_play_path" android:fillColor="#FFFF453A" android:fillAlpha="0" />
-                <path android:name="glint" android:pathData="@string/splash_play_path" android:strokeAlpha="0"
+                <path android:name="fill" android:fillType="evenOdd" android:pathData="@string/splash_play_path" android:fillColor="#FFFFFFFF" android:fillAlpha="0" />
+                <path android:name="glint" android:fillType="evenOdd" android:pathData="@string/splash_play_path" android:strokeAlpha="0"
                     android:strokeWidth="2" android:strokeLineJoin="round">
                     <aapt:attr name="android:strokeColor">
                         <gradient android:type="linear" android:startX="96" android:startY="78" android:endX="132" android:endY="120"

@@ -17,8 +17,8 @@ import com.liskovsoft.smartyoutubetv2.tv.R;
  * like the loader's. The progress lines pick from the same palette ({@link ProgressColor}).
  */
 public final class Accent {
-    public static final int[] START = {0xFFFF453A, 0xFFFF2D87, 0xFFFF7A00, 0xFFFFC300, 0xFF1FD67A, 0xFF0A84FF, 0xFF8E5CFF, 0xFFF2F2F7, 0};
-    public static final int[] END = {0xFFFF2791, 0xFFFF7AC6, 0xFFFFB340, 0xFFFFE066, 0xFF7BF1A8, 0xFF40C8FF, 0xFFD17BFF, 0xFFC7D2FE, 0};
+    public static final int[] START = {0xFF4DE1C1, 0xFFFF2D87, 0xFFFF7A00, 0xFFFFC300, 0xFF1FD67A, 0xFF0A84FF, 0xFF8E5CFF, 0xFFF2F2F7, 0};
+    public static final int[] END = {0xFF30BFA6, 0xFFFF7AC6, 0xFFFFB340, 0xFFFFE066, 0xFF7BF1A8, 0xFF40C8FF, 0xFFD17BFF, 0xFFC7D2FE, 0};
     public static final int[] NAMES = {R.string.mobile_accent_ember, R.string.mobile_accent_sakura, R.string.mobile_accent_sunset, R.string.mobile_accent_honey, R.string.mobile_accent_jade, R.string.mobile_accent_ocean, R.string.mobile_accent_amethyst, R.string.mobile_accent_pearl, R.string.mobile_accent_custom};
     private static final int[] OVERLAYS = {0, R.style.ThemeOverlay_MeeTube_Accent_Sakura, R.style.ThemeOverlay_MeeTube_Accent_Sunset, R.style.ThemeOverlay_MeeTube_Accent_Honey, R.style.ThemeOverlay_MeeTube_Accent_Jade, R.style.ThemeOverlay_MeeTube_Accent_Ocean, R.style.ThemeOverlay_MeeTube_Accent_Amethyst, R.style.ThemeOverlay_MeeTube_Accent_Pearl};
 

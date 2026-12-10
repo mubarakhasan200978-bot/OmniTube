@@ -49,17 +49,13 @@ public final class AppIcon {
     public static final String VICE_CITY = "ViceCity";
     private static final String[] ICONS = {DEFAULT, CLASSIC, FANTASY, GLASS_HEART, RUBY, PLAY, PLAY_DARK, BLAZE,
             RED_CRT, CHROME, PIXEL_PLAY, STARRY_NIGHT, VICE_CITY};
-    // Per icon, in ICONS' order: launcher icon, brand-pill mark.
+    // Per icon, in ICONS' order: launcher icon.
     private static final int[] LAUNCHERS = {R.mipmap.app_icon, R.mipmap.app_icon_classic, R.mipmap.app_icon_fantasy,
             R.mipmap.app_icon_glass_heart, R.mipmap.app_icon_ruby, R.mipmap.app_icon_play,
             R.mipmap.app_icon_play_dark, R.mipmap.app_icon_blaze, R.mipmap.app_icon_red_crt,
             R.mipmap.app_icon_chrome, R.mipmap.app_icon_pixel_play, R.mipmap.app_icon_starry_night,
             R.mipmap.app_icon_gta_vi};
-    private static final int[] MARKS = {R.drawable.ic_meetube_mark_default, R.drawable.ic_meetube_mark_classic,
-            R.drawable.ic_meetube_mark_art, R.drawable.ic_meetube_mark_glass_heart, R.drawable.ic_meetube_mark_ruby,
-            R.drawable.ic_meetube_mark_play, R.drawable.ic_meetube_mark_play_dark, R.drawable.ic_meetube_mark_blaze,
-            R.drawable.ic_meetube_mark_red_crt, R.drawable.ic_meetube_mark_chrome, R.drawable.ic_meetube_mark_pixel_play,
-            R.drawable.ic_meetube_mark_starry_night, R.drawable.ic_meetube_mark_gta_vi};
+    private static final int[] MARKS = new int[ICONS.length];
     /**
      * Icon backgrounds, as alias suffixes; "" is Black, the default. Only the first {@link #PLAIN} icons
      * float on a background (each has an alias per background, e.g. RubyWhite); the rest are full pictures.
@@ -68,6 +64,7 @@ public final class AppIcon {
     private static final int PLAIN = 8;
     private static final String[] ALIASES = new String[ICONS.length + PLAIN * (BACKGROUNDS.length - 1)];
     static {
+        java.util.Arrays.fill(MARKS, R.drawable.ic_omnitube_logo);
         int n = 0;
         for (String icon : ICONS) {
             ALIASES[n++] = icon;
@@ -133,19 +130,17 @@ public final class AppIcon {
         return LAUNCHERS[index(icon)];
     }
 
-    /** The picked icon's mark: the logo alone, without the launcher icon's square (widgets). */
+    /** The brand mark without the launcher background, for widgets and in-app brand pills. */
     @DrawableRes
     public static int mark(Context context) {
         return MARKS[index(current(context))];
     }
 
     /**
-     * The picked icon's mark, no background, as a notification's small icon. Stock Android draws its
-     * outline in one colour; phones that draw small icons in colour show the mark itself.
+     * The monochrome OmniTube mark used as a notification's small icon.
      */
     public static androidx.core.graphics.drawable.IconCompat notificationIcon(Context context) {
-        return androidx.core.graphics.drawable.IconCompat.createWithBitmap(android.graphics.BitmapFactory
-                .decodeResource(context.getApplicationContext().getResources(), mark(context)));
+        return androidx.core.graphics.drawable.IconCompat.createWithResource(context, R.drawable.ic_notification);
     }
 
     /** Puts the picked icon in {@code view}: its mark ({@code mark}, the brand pill) or the launcher icon. */

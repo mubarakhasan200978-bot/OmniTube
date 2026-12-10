@@ -8,6 +8,17 @@
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
 # Add any project specific keep options here:
+-keep class com.liskovsoft.** { *; }
+-keep class com.newtube.** { *; }
+-keep class com.eclipsesource.v8.** { *; }
+-keep class com.google.protobuf.** { *; }
+-keepattributes *Annotation*
+-keepclassmembers,allowobfuscation class * {
+    @com.google.gson.annotations.SerializedName <fields>;
+}
+-keepclasseswithmembers,includedescriptorclasses class * {
+    native <methods>;
+}
 
 # If your project uses WebView with JS, uncomment the following
 # and specify the fully qualified class name to the JavaScript interface

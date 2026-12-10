@@ -109,8 +109,9 @@
         android:name="com.newtube.mobile.MobileMainApplication"
         android:banner="@drawable/meetube_tv_banner"
         android:theme="@style/Theme.NewTube"
-        android:icon="@drawable/ic_meetube_mark_default"
-        tools:replace="android:name,android:theme,android:icon">
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        tools:replace="android:name,android:theme,android:icon,android:roundIcon">
 
         <!-- TV autostart (boot, screen on, charger, shutdown...) for the remote control service,
              which the phone keeps off: an exported wake-on-everything receiver reads as malware. -->
@@ -968,7 +969,7 @@
              with MeeTune's icon: it plays only music. -->
         <service
             android:name="com.newtube.mobile.car.CarMediaService"
-            android:icon="@drawable/ic_meetune"
+            android:icon="@drawable/ic_launcher_monochrome"
             android:label="@string/meetune_name"
             android:exported="true"
             android:foregroundServiceType="mediaPlayback">

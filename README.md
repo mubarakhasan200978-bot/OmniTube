@@ -1,58 +1,40 @@
-<p align="center"><img src=".github/assets/meetube/icon.png" width="112" alt="MeeTube logo"></p>
+# OmniTube
 
-<h1 align="center">MeeTube</h1>
+OmniTube is a GPL-3.0 rebrand of [MeeTube](https://github.com/yashoncode/meetube). It preserves MeeTube's source and copyright notices, including the SmartTube, NewTube, and AutoEq attributions.
 
-<p align="center">
-<a href="https://github.com/yashoncode/meetube/releases/latest"><img src="https://raw.githubusercontent.com/yashoncode/meetube/badges/release.svg" alt="Release"></a>
-<a href="https://meetubeapps.vercel.app/"><img src="https://raw.githubusercontent.com/yashoncode/meetube/badges/downloads.svg" alt="Downloads"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-e8743b?style=for-the-badge" alt="License: GPLv3"></a>
-<a href="#support-meetube"><img src="https://img.shields.io/badge/Support-MeeTube-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support MeeTube"></a>
-</p>
-
-**YouTube, reimagined. Different by design. Smooth by nature.** <br><br> **A YouTube video and music client, all in one app:** MeeTube for videos, and MeeTune, its music side, one tap away.<br><br> No ads. No interruptions. Just a gorgeous liquid glass interface, synced lyrics, background playback, and one-tap downloads.<br><br> **A fresh way to experience YouTube.**<br><br>
-
-<p align="center"><img src=".github/assets/meetube/showcase.webp" width="100%" alt="MeeTube in seven cards: Watch (no ads, real dislikes), Synced lyrics (every line, right on time), Home (videos play as you scroll), Channels (posts, Shorts and live chat), YouTube mode (the look you know), Equalizer (tune how it sounds) and Offline (4K, smart and auto downloads)"></p>
-
-
-<p align="center"><a href="https://github.com/yashoncode/meetube/releases/latest"><b>⬇ Download the latest MeeTube</b></a></p>
-
-<p align="center"><a href="#meetube-tv"><b>📺 On a TV? Get MeeTube TV</b></a></p>
+An Android video and music client with the existing liquid-glass interface, playback, download, offline, caption, karaoke, and Android Auto features.
 
 > [!IMPORTANT]
-> MeeTube is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
+> OmniTube is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
 
 ## Features
 
 <table>
 <tr>
-<td width="25%"><img src=".github/assets/meetube/screens/meetune_home_new.jpg" alt="MeeTune, MeeTube's music side"></td>
-<td width="25%"><img src=".github/assets/meetube/screens/meetune_player.jpg" alt="MeeTune's player with synced lyrics"></td>
 <td width="50%">
 
-### MeeTune, your music side (beta)
-One app for YouTube videos **and** YouTube Music. Tap the logo on Home and MeeTube turns into a music app; tap it again to go back.
+### OmniTune, your music side (beta)
+One app for YouTube videos **and** YouTube Music. Tap the logo on Home and OmniTube turns into a music app; tap it again to go back.
 
 - 🎤 **AI Karaoke (beta):** removes the vocals from any song right on your phone, so you can sing along. Nothing is uploaded.
-- 🎧 **MeeTuneMix:** songs flow into each other like a DJ set. The ending song fades out where its music ends and the next one fades in, with no volume jumps or cut vocals.
+- 🎧 **OmniTuneMix:** songs flow into each other like a DJ set. The ending song fades out where its music ends and the next one fades in, with no volume jumps or cut vocals.
 - **Your music:** YouTube Music's Home, Explore, Library and Search, with albums, artists, playlists, moods and your liked songs.
-- **A real music player:** synced lyrics that light up word by word, looping canvas covers, three player styles (MeeTune, Glacier and Glastic Glacier), swipe the cover for the next or previous song, the song's music video a tap away, a **Best part** pill that jumps to the hook, comments, double tap the cover to skip, the song's format on a glass pill, and a radio that keeps the songs coming.
+- **A real music player:** synced lyrics that light up word by word, looping canvas covers, three player styles (OmniTune, Glacier and Glastic Glacier), swipe the cover for the next or previous song, the song's music video a tap away, a **Best part** pill that jumps to the hook, comments, double tap the cover to skip, the song's format on a glass pill, and a radio that keeps the songs coming.
 - 📱 **Reels:** a swipe feed of songs picked for you in Explore. Like, save, flip the card for the lyrics, and it keeps playing when you leave the app.
-- 🎶 **Open in MeeTune:** a music video gets a button that carries on the song in MeeTune from the same spot.
+- 🎶 **Open in OmniTune:** a music video gets a button that carries on the song in OmniTune from the same spot.
 - 🎮 **Games while you listen:** eight small games in the song menu, tinted with the cover's colour, with the synced lyric line still under the board.
 - **Learns your taste:** "Because you played" rows on Home built from your History, and plays reported to YouTube Music so its Home learns from them.
 - **Sound that surrounds you:** Spatial sound with a real head model (MIT KEMAR) and a Cinema level with deeper bass, Head tracking on Android 13+ through your phone's own spatial audio, Dolby, headphone correction, and crossfade between songs.
 - **Quality your way:** pick the audio quality for Wi-Fi and for mobile data, and a speed for your songs (0.25x to 4x, in 0.01 steps) that a video's speed never changes. Slowed + reverb and Nightcore are in the song menu too.
-- 🚗 **Android Auto:** MeeTune in your car with Home, Made for you, Recents and Library, voice search and lyrics. Tap **Connect to car** in the player menu to move the song you're playing to the car.
-- **Plays anywhere:** downloads with lyrics play offline, cached songs play with no network at all, Phone music plays the songs already on your phone, and music.youtube.com links open right in MeeTune.
+- 🚗 **Android Auto:** OmniTune in your car with Home, Made for you, Recents and Library, voice search and lyrics. Tap **Connect to car** in the player menu to move the song you're playing to the car.
+- **Plays anywhere:** downloads with lyrics play offline, cached songs play with no network at all, Phone music plays the songs already on your phone, and music.youtube.com links open right in OmniTune.
 - **Its own space:** a History, Downloads and an equalizer just for your songs, and a player kept apart from your videos.
 
-MeeTune is in beta and growing with every release.
+OmniTune is in beta and growing with every release.
 
 </td>
 </tr>
 <tr>
-<td width="25%"><img src=".github/assets/meetube/screens/home.jpg" alt="Home with autoplay"></td>
-<td width="25%"><img src=".github/assets/meetube/screens/youtube_mode.jpg" alt="YouTube mode"></td>
 <td width="50%">
 
 ### Liquid glass, or YouTube mode
@@ -61,8 +43,6 @@ Frosted glass on the tab bar, the player and Shorts, lit by a glow that follows 
 </td>
 </tr>
 <tr>
-<td width="25%"><img src=".github/assets/meetube/screens/compact_player.jpg" alt="Compact watch page"></td>
-<td width="25%"><img src=".github/assets/meetube/screens/most_replayed.jpg" alt="Most replayed graph"></td>
 <td width="50%">
 
 ### A player that shows more
@@ -71,8 +51,6 @@ The compact watch page puts the actions beside Subscribe and the top comments ri
 </td>
 </tr>
 <tr>
-<td width="25%"><img src=".github/assets/meetube/lyrics.jpg" alt="Synced lyrics"></td>
-<td width="25%"><img src=".github/assets/meetube/screens/equalizer.jpg" alt="Equalizer in the player"></td>
 <td width="50%">
 
 ### Synced lyrics and an equalizer
@@ -81,8 +59,6 @@ Music videos get live, line-by-line lyrics from the provider you pick. The **equ
 </td>
 </tr>
 <tr>
-<td width="25%"><img src=".github/assets/meetube/screens/channel.jpg" alt="A channel page"></td>
-<td width="25%"><img src=".github/assets/meetube/screens/posts.jpg" alt="Community posts"></td>
 <td width="50%">
 
 ### Channels, posts and live chat
@@ -91,8 +67,6 @@ Channel pages with the banner, Subscribe, every tab and a search for the channel
 </td>
 </tr>
 <tr>
-<td width="25%"><img src=".github/assets/meetube/screens/search.jpg" alt="Search with filters"></td>
-<td width="25%"><img src=".github/assets/meetube/screens/subscriptions.jpg" alt="Subscriptions"></td>
 <td width="50%">
 
 ### Search and Subscriptions
@@ -101,11 +75,10 @@ YouTube's one-tap chips for Videos, Shorts, Live and Recently uploaded, plus the
 </td>
 </tr>
 <tr>
-<td width="25%"><img src=".github/assets/meetube/screens/you.jpg" alt="The You page with Downloads"></td>
 <td colspan="2">
 
 ### Downloads in 4K, smart, automatic and offline
-Save videos up to **4K** in any folder you pick, fast over several connections at once, with subtitles if you want them. Tick just the videos you want from a playlist. **Smart downloads** remember your quality, so one tap saves. Turn on **auto download** and new uploads from the channels and playlists you choose download on their own. **Smart Offline** keeps a fresh batch from Home, Shorts, Subscriptions or your playlists saved on Wi-Fi, and when the network drops MeeTube goes **offline by itself**: Home shows your saved videos, Shorts plays your downloaded Shorts, and SponsorBlock still skips.
+Save videos up to **4K** in any folder you pick, fast over several connections at once, with subtitles if you want them. Tick just the videos you want from a playlist. **Smart downloads** remember your quality, so one tap saves. Turn on **auto download** and new uploads from the channels and playlists you choose download on their own. **Smart Offline** keeps a fresh batch from Home, Shorts, Subscriptions or your playlists saved on Wi-Fi, and when the network drops OmniTube goes **offline by itself**: Home shows your saved videos, Shorts plays your downloaded Shorts, and SponsorBlock still skips.
 
 </td>
 </tr>
@@ -124,12 +97,12 @@ Save videos up to **4K** in any folder you pick, fast over several connections a
 | 🕒 **Timed comments** | Comments with timestamps pop up as the video reaches their moment, with a Timed filter next to Top and Newest. Edit your own comments from their ⋮ menu. |
 | 🎁 **Your YouTube Recap** | Every December a Recap pill beside your name on You opens a full screen story of your year, with a Share button on every card. |
 | 🔔 **Notifications** | Your YouTube inbox with All, Comments and Mentions, plus a history of the new uploads you missed. |
-| 🧩 **Widgets and shortcuts** | Glass home screen widgets for MeeTune, Quick actions and Now playing, and MeeTune, Shorts, Search and Subscriptions in the app icon's menu. |
+| 🧩 **Widgets and shortcuts** | Glass home screen widgets for OmniTune, Quick actions and Now playing, and OmniTune, Shorts, Search and Subscriptions in the app icon's menu. |
 | 📐 **Tablets too** | Comments and live chat open on the right with Up next under the video. |
 | 🎨 **Make it yours** | Theme, light or dark, app icon and its background, three nav bar styles with a lens you size and zoom, Glass, AMOLED or Mist sheets, launch animations, ambient glow speed, snow, sakura or stars drifting behind your feeds, rounder or sharper cards, your own emoji font, Home layout, tabs and player buttons you drag into order on a picture of the real player. |
 | 🌏 **Speaks your language** | English, Español, Polski, Português (Brasil), Română, Русский, Türkçe, Tiếng Việt, 简体中文, 繁體中文 and العربية. [Help translate](TRANSLATING.md). |
 | 🐞 **Report from the app** | Send log (or a shake of the phone) opens a form that fills in the GitHub issue for you, with your phone details and the log file ready to attach or send anywhere. |
-| 🔐 **Your account** | Continue with Google signs you in for videos, MeeTune, comments and live chat in one go, or use it without an account. Cast to your TV. |
+| 🔐 **Your account** | Continue with Google signs you in for videos, OmniTune, comments and live chat in one go, or use it without an account. Cast to your TV. |
 
 ## Download
 
@@ -137,73 +110,48 @@ Get the APK for your phone from [Releases](https://github.com/yashoncode/meetube
 
 | Your device | File |
 |:--|:--|
-| Most phones (64-bit) | `MeeTube_<version>_arm64-v8a.apk` |
-| Older phones (32-bit) | `MeeTube_<version>_armeabi-v7a.apk` |
-| Not sure | `MeeTube_<version>_universal.apk` |
+| Most phones (64-bit) | `OmniTube_<version>_arm64-v8a.apk` |
+| Older phones (32-bit) | `OmniTube_<version>_armeabi-v7a.apk` |
+| Not sure | `OmniTube_<version>_universal.apk` |
 
 Android 7.0 or later.
 
 Every release is built and signed in public by [GitHub Actions](https://github.com/yashoncode/meetube/actions/workflows/release.yml) from this repository's source, so you can see exactly how each APK was made.
 
-## MeeTube TV
+## OmniTube TV
 
-MeeTube's glass design on Android TV and Google TV, tuned its own way. It installs as its own app and updates itself.
+OmniTube's glass design on Android TV and Google TV, tuned its own way. It installs as its own app and updates itself.
 
-- **Glass Home.** A frosted sidebar with a focus pill that glides between MeeTube's icons.
+- **Glass Home.** A frosted sidebar with a focus pill that glides between OmniTube's icons.
 - **Glass player.** One frosted panel at the bottom: a seek bar with a glowing knob, and every button in a single row.
 - **Search that glows.** The screen's edges light up when Search opens, and your words glow as you type.
 
 <p align="center">
-<a href="https://github.com/yashoncode/meetube-tv"><img src="https://raw.githubusercontent.com/yashoncode/meetube-tv/main/.github/assets/meetube/tv_home.jpg" width="49%" alt="MeeTube TV: Home with the glass sidebar open"></a>
-<a href="https://github.com/yashoncode/meetube-tv"><img src="https://raw.githubusercontent.com/yashoncode/meetube-tv/main/.github/assets/meetube/tv_player.jpg" width="49%" alt="MeeTube TV: the glass player, every button in one row"></a>
-<a href="https://github.com/yashoncode/meetube-tv"><img src="https://raw.githubusercontent.com/yashoncode/meetube-tv/main/.github/assets/meetube/tv_shorts_player.jpg" width="49%" alt="MeeTube TV: a short in a rounded 9:16 card, its colors glowing around it"></a>
-<a href="https://github.com/yashoncode/meetube-tv"><img src="https://raw.githubusercontent.com/yashoncode/meetube-tv/main/.github/assets/meetube/tv_search.jpg" width="49%" alt="MeeTube TV: search results with suggestions on top"></a>
 </p>
 
-<p align="center"><a href="https://github.com/yashoncode/meetube-tv"><b>📺 Get MeeTube TV for your Android TV</b></a></p>
+<p align="center"><a href="https://github.com/yashoncode/meetube-tv"><b>📺 Get OmniTube TV for your Android TV</b></a></p>
 
 Downloads, the changelog and the code all live in [meetube-tv](https://github.com/yashoncode/meetube-tv). Get the newest APK from its [latest release](https://github.com/yashoncode/meetube-tv/releases/latest), and report TV bugs in its [issues](https://github.com/yashoncode/meetube-tv/issues).
 
-## Community
-
-Join the MeeTube community on Telegram to get help, report bugs, suggest features and hear about new releases first.
-
-<p align="center"><a href="https://t.me/meetubecommunity"><img src="https://img.shields.io/badge/MeeTube%20Community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Join the MeeTube community on Telegram"></a></p>
-
 ## Build
+
+Open this directory in Android Studio. Release signing values can be copied from `keystore.properties.example` into the ignored `keystore.properties` file.
 
 ```
 ./gradlew :mobile:assembleStmobileDebug     # debug, for testing
 ./gradlew :mobile:assembleStmobileRelease   # release, signed with keystore.properties if present
-# APKs: mobile/build/outputs/renamed_apks/stmobile<Type>/MeeTube_<version>_<abi>.apk
+# APKs: mobile/build/outputs/renamed_apks/stmobile<Type>/OmniTube_<version>_<abi>.apk
 ```
 
-Releases are made by pushing a `vX.Y.Z` tag: [release.yml](.github/workflows/release.yml) builds the signed APKs and publishes the GitHub release with its changelog. The glass is `mobile/src/stmobile/java/com/newtube/mobile/ui/common/GlassView.java`; the README showcase comes from `python tools/render_showcase.py`. Clone with `--recurse-submodules`. The backend lives in the `MediaServiceCore` and `SharedModules` submodules (MeeTube's own forks). Add `-PemulatorAbi` to run on an x86_64 emulator. Developer notes are in [CLAUDE.md](CLAUDE.md).
-
-## Support MeeTube
-
-Behind every little feature are hours of my life, a few sleepless nights, and a lot of hope that someone out there finds it useful.
-
-❤️ If you love my work, buy me a coffee. ☕<br>
-If you don't, maybe buy me a tea? 🍵
-
-No pressure, though. I built this with love, not expectations. ❤️
-
-<p align="center"><a href="https://buymeacoffee.com/yashwynth"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy me a coffee"></a></p>
-
-In India? Scan to send a coffee (or a chai) over UPI (`yashwynth@slc`):
-
-<p align="center"><img src=".github/assets/meetube/upi-qr.jpeg" width="240" alt="UPI QR code for yashwynth@slc"></p>
-
-A star on GitHub or sharing MeeTube with a friend helps just as much. Thank you for using it! ❤️
+The glass implementation is `mobile/src/stmobile/java/com/newtube/mobile/ui/common/GlassView.java`. Clone with `--recurse-submodules`; the backend is in the `MediaServiceCore` and `SharedModules` submodules. The source project and its original authors are credited below.
 
 ## Credits
 
-Big thanks to [SmartTube](https://github.com/yuliskov/SmartTube) by [@yuliskov](https://github.com/yuliskov) and [NewTube](https://github.com/aleixrodriala/newtube) by [@aleixrodriala](https://github.com/aleixrodriala). Their open source work made MeeTube and MeeTube TV possible.
+Big thanks to OmniTube by [@yashoncode](https://github.com/yashoncode), [SmartTube](https://github.com/yuliskov/SmartTube) by [@yuliskov](https://github.com/yuliskov), and [NewTube](https://github.com/aleixrodriala/newtube) by [@aleixrodriala](https://github.com/aleixrodriala). Their open-source work made this app possible.
 
 Headphone correction uses the profiles from [AutoEq](https://github.com/jaakkopasanen/AutoEq) by [@jaakkopasanen](https://github.com/jaakkopasanen).
 
-And thank you to everyone who sent a fix, reported a bug or suggested an idea. MeeTube is better because of you:
+And thank you to everyone who sent a fix, reported a bug or suggested an idea. OmniTube is better because of you:
 
 <p align="center">
 <a href="https://github.com/KrishnakantShedge" title="KrishnakantShedge"><img src="https://github.com/KrishnakantShedge.png?size=96" width="48" height="48" alt="KrishnakantShedge"></a>
@@ -300,4 +248,4 @@ And thank you to everyone who sent a fix, reported a bug or suggested an idea. M
 
 ## License
 
-MeeTube is © 2026-present yashoncode, licensed under the GNU General Public License v3.0, see [LICENSE](LICENSE). Code that came from SmartTube and NewTube keeps its MIT notice (© 2020-present yuliskov), and every other notice is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+OmniTube is © 2026-present yashoncode, licensed under the GNU General Public License v3.0, see [LICENSE](LICENSE). Code that came from SmartTube and NewTube keeps its MIT notice (© 2020-present yuliskov), and every other notice is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

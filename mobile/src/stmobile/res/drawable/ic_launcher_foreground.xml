@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:name="badge_shape"
+        android:pathData="M29,34.875h50a9,9 0,0 1,9 9v20.25a9,9 0,0 1,-9 9h-50a9,9 0,0 1,-9 -9v-20.25a9,9 0,0 1,9 -9z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="20"
+                android:startY="54"
+                android:endX="88"
+                android:endY="54">
+                <item android:color="#4F46E5" android:offset="0" />
+                <item android:color="#9B2BCB" android:offset="0.52" />
+                <item android:color="#E11D48" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,36h50a7.5,7.5 0,0 1,7.5 7.5"
+        android:strokeColor="#99FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.1" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,43.8a10.2,10.2 0,1 0,0 20.4a10.2,10.2 0,1 0,0 -20.4M54,49.1a4.9,4.9 0,1 1,0 9.8a4.9,4.9 0,1 1,0 -9.8" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M52.1,49.8a0.9,0.9 0,0 0,-1.35 0.78v6.85a0.9,0.9 0,0 0,1.35 0.78l6.16,-3.36a0.9,0.9 0,0 0,0 -1.56z" />
+</vector>

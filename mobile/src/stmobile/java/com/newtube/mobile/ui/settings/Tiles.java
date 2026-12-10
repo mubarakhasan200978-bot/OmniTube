@@ -657,7 +657,7 @@ public final class Tiles {
      * or a list on it (in a given theme's colours), or a thumbnail with where its frame comes from.
      */
     private static final class Picture extends Drawable {
-        private static final int ACCENT = 0xFFFF453A;
+        private static final int ACCENT = 0xFF4F46E5;
         private final int mKind;
         private final int mScreen;
         private final int mBlock;

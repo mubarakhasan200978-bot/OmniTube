@@ -10,7 +10,7 @@
             android:viewportHeight="240">
             <group android:name="ghost" android:pivotX="128" android:pivotY="120" android:translateX="-8"
                 android:scaleX="0.72" android:scaleY="0.72">
-                <path android:name="ghost_path" android:pathData="@string/splash_play_path" android:fillAlpha="0"
+                <path android:name="ghost_path" android:fillType="evenOdd" android:pathData="@string/splash_play_path" android:fillAlpha="0"
                     android:strokeAlpha="0" android:strokeWidth="1.6" android:strokeLineJoin="round">
                     <aapt:attr name="android:fillColor">
                         <gradient android:type="linear" android:startX="96" android:startY="78" android:endX="168" android:endY="162"
@@ -27,8 +27,8 @@
             </group>
             <group android:name="play" android:pivotX="128" android:pivotY="120" android:translateX="-8"
                 android:scaleX="0.72" android:scaleY="0.72">
-                <path android:name="play_path" android:pathData="@string/splash_play_path" android:fillAlpha="0"
-                    android:fillColor="#FFFF453A" />
+                <path android:name="play_path" android:fillType="evenOdd" android:pathData="@string/splash_play_path" android:fillAlpha="0"
+                    android:fillColor="#FFFFFFFF" />
             </group>
         </vector>
     </aapt:attr>

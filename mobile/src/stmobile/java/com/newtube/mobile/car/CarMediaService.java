@@ -527,7 +527,7 @@ public final class CarMediaService extends MediaLibraryService {
             String likedPage = CarMusic.likedPage(this); // signed out, the phone playlist the heart fills
             if (likedPage != null) {
                 rows.add(folder(page(likedPage, null), getString(R.string.meetune_liked), null,
-                        CarArtProvider.tile(this, "ic_meetune_heart_filled", 0xFFFF2D55, 0xFF9E0F35), null));
+                        CarArtProvider.tile(this, "ic_meetune_heart_filled", 0xFFE11D48, 0xFF9E0F35), null));
             }
             rows.add(folder(DOWNLOADS, getString(R.string.meetune_downloads), null,
                     CarArtProvider.tile(this, "ic_meetune_download", 0xFF2D9CFF, 0xFF1446A8), null));

@@ -66,6 +66,7 @@ final class AboutPeople {
         rows.add(person("CaLeb-Nguy3n", context.getString(R.string.mobile_about_credit_storage)));
         rows.add(person("m0in01", context.getString(R.string.mobile_about_credit_icons)));
         rows.add(SettingsRow.header(context.getString(R.string.mobile_about_contributors_built_on)));
+        rows.add(person("yashoncode", context.getString(R.string.mobile_about_credit_meetube)));
         rows.add(person("yuliskov", context.getString(R.string.mobile_about_credit_smarttube)));
         rows.add(person("aleixrodriala", context.getString(R.string.mobile_about_credit_newtube)));
         rows.add(person("Kyant0", context.getString(R.string.mobile_about_credit_backdrop)));

@@ -28,11 +28,9 @@
              (screens also turn them off at runtime: BounceOverscroll). -->
         <item name="android:scrollViewStyle">@style/Widget.MeeTube.NoScrollbars.ScrollView</item>
         <item name="android:listViewStyle">@style/Widget.MeeTube.NoScrollbars.ListView</item>
-        <!-- MEETUBE(launch): the system splash shows the launch animation's first frame, still, from
-             the tap; the animation itself plays in-app over Home (LaunchSplash), since vivo's splash
-             never animates. The same on every phone and for every app icon. -->
-        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/splash_play_still</item>
-        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/mobile_color_background</item>
+        <!-- OmniTube splash branding is the same 16:9 mark used by launcher icons and in-app launch effects. -->
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/ic_omnitube_logo</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/omni_obsidian</item>
         <item name="android:windowSplashScreenAnimationDuration" tools:targetApi="31">0</item>
         <!-- MEETUBE(loader): every circular spinner is the loader picked in Settings > Customization
              (meetubeLoader; Loader applies the pick's overlay to each screen's theme). -->
@@ -51,9 +49,9 @@
         <item name="android:progressBarStyle">@style/Widget.MeeTube.Loader</item>
         <item name="android:progressBarStyleLarge">@style/Widget.MeeTube.Loader.Large</item>
         <item name="android:progressBarStyleSmall">@style/Widget.MeeTube.Loader.Small</item>
-        <!-- MEETUBE(accent): Ember, the red; Accent applies another palette's overlay. -->
-        <item name="meetubeAccent">#FFFF453A</item>
-        <item name="meetubeAccentDeep">#FFD7372D</item>
+        <!-- OmniTube indigo is the default accent; the selected accent overlay can replace it. -->
+        <item name="meetubeAccent">@color/omni_indigo</item>
+        <item name="meetubeAccentDeep">@color/omni_indigo_deep</item>
         <!-- MEETUBE(youtube mode): rounded cards and the floating bar unless YouTube mode is on. -->
         <item name="meetubeCardCorner">@dimen/mobile_card_corner_radius</item>
         <item name="meetubeRowCorner">12dp</item>
@@ -67,15 +65,9 @@
         <item name="meetubeNavLiquid">true</item>
         <item name="colorPrimary">?attr/meetubeAccent</item>
         <item name="colorPrimaryDark">@color/mobile_color_primary_dark</item>
-        <!-- Selection controls (checkbox, radio, switch, text caret) and any untinted
-             indeterminate ProgressBar read the accent. Left at the framework default this
-             was Material pink on a black-and-red app: the whole settings screen - section
-             headers, ticks, radio dots - came out #FF4081. Monochrome instead, per the
-             "subtle states, no tints" rule; red stays the brand/playback colour and the
-             one accent tint left is the cast-connected icon. -->
-        <item name="colorAccent">@color/mobile_color_on_surface</item>
+        <item name="colorAccent">?attr/meetubeAccent</item>
         <item name="colorSecondary">@color/mobile_color_on_surface</item>
-        <item name="colorControlActivated">@color/mobile_color_on_surface</item>
+        <item name="colorControlActivated">?attr/meetubeAccent</item>
         <item name="android:colorBackground">@color/mobile_color_background</item>
         <item name="colorSurface">@color/mobile_color_surface</item>
         <item name="colorOnSurface">@color/mobile_color_on_surface</item>
@@ -156,8 +148,8 @@
     <!-- The neon loader's ring, radius 8 (its widest glow stays inside the 24 box), from the top. -->
     <string name="neon_ring_path" translatable="false">M12,4 A8,8 0 1,1 12,20 A8,8 0 1,1 12,4</string>
     <!-- The launch animation's play symbol (avd_splash_glass), round-cornered, centred in 240. -->
-    <string name="splash_play_path" translatable="false">M96,88 L96,152 Q96,162 104.64,156.96 L159.36,125.04 Q168,120 159.36,114.96 L104.64,83.04 Q96,78 96,88 Z</string>
-    <string name="splash_tile_path" translatable="false">M96,64 L144,64 A32,32 0 0,1 176,96 L176,144 A32,32 0 0,1 144,176 L96,176 A32,32 0 0,1 64,144 L64,96 A32,32 0 0,1 96,64 Z</string>
+    <string name="splash_play_path" translatable="false">M120,96a24,24 0 1,0 0,48a24,24 0 1,0 0,-48M120,109a11,11 0 1,1 0,22a11,11 0 1,1 0,-22M114,111L134,120L114,129Z</string>
+    <string name="splash_tile_path" translatable="false">M52,70.5h136a20,20 0 0,1 20,20v59a20,20 0 0,1 -20,20h-136a20,20 0 0,1 -20,-20v-59a20,20 0 0,1 20,-20z</string>
 
     <style name="Widget.NewTube.Snackbar.Action" parent="Widget.MaterialComponents.Button.TextButton.Snackbar">
         <item name="android:textColor">@color/mobile_color_background</item>
@@ -677,8 +669,8 @@
     <!-- MEETUBE(loader): the other loaders of the picker (Loader), over the default neon ring. -->
     <!-- MEETUBE(accent): one per palette (ui.common.Accent). -->
     <style name="ThemeOverlay.MeeTube.Accent.Ember" parent="">
-        <item name="meetubeAccent">#FFFF453A</item>
-        <item name="meetubeAccentDeep">#FFD7372D</item>
+        <item name="meetubeAccent">@color/omni_indigo</item>
+        <item name="meetubeAccentDeep">@color/omni_indigo_deep</item>
     </style>
     <style name="ThemeOverlay.MeeTube.Accent.Sakura" parent="">
         <item name="meetubeAccent">#FFFF2D87</item>
