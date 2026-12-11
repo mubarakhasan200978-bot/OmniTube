@@ -7,7 +7,11 @@ import android.content.SharedPreferences;
 import android.graphics.drawable.Animatable;
 import android.os.Bundle;
 import android.provider.Settings;
+import android.view.Gravity;
+import android.view.View;
 import android.view.ViewGroup;
+import android.view.animation.OvershootInterpolator;
+import android.widget.FrameLayout;
 import android.widget.ImageView;
 
 import androidx.core.content.ContextCompat;
@@ -15,10 +19,8 @@ import androidx.core.content.ContextCompat;
 import com.liskovsoft.smartyoutubetv2.tv.R;
 
 /**
- * OmniTube launch animation (one of the avd_splash_* drawables, picked in Settings >
- * Customize theme > Launch animation), played over Home's first frame once per process. Not the
- * system splash's animated icon: vivo's launcher shows its own starting window and never plays it
- * (YouTube animates in-app the same way).
+ * OmniTube launch animation, played over Home on each eligible launcher entry. The default 16:9
+ * badge follows the selected app icon; alternate launch styles use their avd_splash_* drawable.
  */
 public final class LaunchSplash {
     public static final int OFF = 0;
@@ -29,10 +31,9 @@ public final class LaunchSplash {
     public static final int RIPPLE = 5;
     private static final String PREFS = "launch_splash";
     private static final String STYLE = "style";
-    private static final long OMNITUBE_PLAY_MS = 450;
-    private static final long ALTERNATE_PLAY_MS = 480;
+    private static final long SCALE_MS = 600;
+    private static final long HOLD_MS = 50;
     private static final long FADE_MS = 180;
-    private static boolean sPlayed;
     private static boolean sLauncherEligible;
 
     private LaunchSplash() {
@@ -71,35 +72,62 @@ public final class LaunchSplash {
     public static void play(Activity activity, Bundle savedInstanceState) {
         boolean eligible = sLauncherEligible;
         sLauncherEligible = false;
-        if (sPlayed || !eligible || savedInstanceState != null
+        if (!eligible || savedInstanceState != null
                 || activity.isInPictureInPictureMode()
                 || Settings.Global.getFloat(activity.getContentResolver(),
                         Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f) {
             return;
         }
-        sPlayed = true;
         int style = style(activity);
         if (style == OFF) {
             return;
         }
-        if (style == GLASS_TILE) {
-            ViewGroup content = activity.findViewById(android.R.id.content);
-            OmniSplashOverlay overlay = new OmniSplashOverlay(activity);
-            content.addView(overlay, new ViewGroup.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-            overlay.start();
-            return;
-        }
+        int drawable = drawable(style);
+        FrameLayout overlay = new FrameLayout(activity);
+        overlay.setBackgroundColor(ContextCompat.getColor(activity, R.color.mobile_color_background));
+        overlay.setClickable(true);
+        overlay.setFocusable(true);
+        overlay.setFocusableInTouchMode(true);
+
         ImageView splash = new ImageView(activity);
-        splash.setBackgroundColor(ContextCompat.getColor(activity, R.color.mobile_color_background));
         splash.setScaleType(ImageView.ScaleType.FIT_CENTER);
-        splash.setImageResource(drawable(style));
-        splash.setClickable(true); // nothing under it takes a tap before it is gone
-        ((ViewGroup) activity.getWindow().getDecorView()).addView(splash,
-                new ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-        ((Animatable) splash.getDrawable()).start();
-        long playMs = style == GLASS_TILE ? OMNITUBE_PLAY_MS : ALTERNATE_PLAY_MS;
-        splash.animate().alpha(0f).setStartDelay(playMs).setDuration(FADE_MS).setInterpolator(Motion.STANDARD)
-                .withEndAction(() -> ((ViewGroup) splash.getParent()).removeView(splash));
+        splash.setImageResource(style == GLASS_TILE ? AppIcon.mark(activity) : drawable);
+        splash.setLayerType(View.LAYER_TYPE_HARDWARE, null);
+        float initialScale = style == GLASS_TILE ? 0.65f : 0.82f;
+        splash.setScaleX(initialScale);
+        splash.setScaleY(initialScale);
+        FrameLayout.LayoutParams splashParams;
+        if (style == GLASS_TILE) {
+            int size = Math.round(108 * activity.getResources().getDisplayMetrics().density);
+            splashParams = new FrameLayout.LayoutParams(size, size, Gravity.CENTER);
+        } else {
+            splashParams = new FrameLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
+        }
+        overlay.addView(splash, splashParams);
+
+        ViewGroup content = activity.findViewById(android.R.id.content);
+        content.addView(overlay, new ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        if (splash.getDrawable() instanceof Animatable) {
+            ((Animatable) splash.getDrawable()).start();
+        }
+        splash.animate()
+                .scaleX(1f)
+                .scaleY(1f)
+                .setDuration(SCALE_MS)
+                .setInterpolator(new OvershootInterpolator(0.8f))
+                .withEndAction(() -> splash.animate()
+                        .alpha(0f)
+                        .setStartDelay(HOLD_MS)
+                        .setDuration(FADE_MS)
+                        .setInterpolator(Motion.STANDARD)
+                        .withEndAction(() -> {
+                            if (overlay.getParent() instanceof ViewGroup) {
+                                ((ViewGroup) overlay.getParent()).removeView(overlay);
+                            }
+                        })
+                        .start())
+                .start();
     }
 }

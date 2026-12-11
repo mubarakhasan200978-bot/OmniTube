@@ -19,8 +19,8 @@ import com.liskovsoft.smartyoutubetv2.tv.R;
 /**
  * OmniTube app icon selection. Each icon is an
  * {@code activity-alias} of SplashActivity (stmobile AndroidManifest, com.newtube.mobile.icon.*) and
- * exactly one is enabled. The in-app marks (Home's brand pill, the update sheet) follow the pick too;
- * the launch animation is the same for every icon (LaunchSplash). Only icons built into the APK can
+ * exactly one is enabled. The in-app marks (Home's brand pill, the update sheet, and the default
+ * 16:9 launch animation) follow the pick too. Only icons built into the APK can
  * be a launcher icon, so there is no upload-your-own (tried: it could only ever be a shortcut beside the real icon).
  *
  * <p>Disabling an alias makes Android close the task it started, and the system then refuses to

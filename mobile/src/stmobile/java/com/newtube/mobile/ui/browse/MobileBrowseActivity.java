@@ -4740,6 +4740,7 @@ public class MobileBrowseActivity extends MobileActivity
     @Override
     protected void onResume() {
         super.onResume();
+        com.newtube.mobile.ui.common.LaunchSplash.play(this, null);
         finishNavLens();
         if (mVeiled > 0f && (mVeil == null || !mVeil.isRunning() || mVeiled == 1f)) {
             veil(false); // MEETUBE(shorts veil): back from a short by any other way
@@ -5078,6 +5079,7 @@ public class MobileBrowseActivity extends MobileActivity
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
+        com.newtube.mobile.ui.common.LaunchSplash.play(this, null);
         handleOpenDownloads(intent);
         int tab = intent.getIntExtra(EXTRA_NAV_TAB, 0);
         // Back from Search on the tab already open: not a re-tap, the feed stays where it was

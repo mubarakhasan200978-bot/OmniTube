@@ -160,8 +160,8 @@ android {
         applicationId "com.omnitube.app"
         minSdk = project.ext.minSdkVersion
         targetSdk = project.ext.targetSdkVersion
-        versionCode 2387
-        versionName "31.97"
+        versionCode 30711
+        versionName "3.7.11"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         // NEWTUBE(fdroid): reproducible builds - with SOURCE_DATE_EPOCH set (F-Droid's build server
         // sets it to the commit time) the stamp is that, not the wall clock, so two builds of one
@@ -323,10 +323,10 @@ android {
             // 1.0.0 -> 10000, 1.0.1 -> 10001, 1.1.0 -> 10100, 2.0.0 -> 20000.
             // MEETUBE: every release has a code name after its number (Settings > About, App info);
             // APK files and the update manifest use the number alone.
-            versionCode 30710
+            versionCode 30711
             // Telegram betas (tools/telegram_beta.py) pass -PbetaVersion=3.6.5.N: same versionCode,
             // so a beta installs over the release and the next release updates it.
-            versionName project.findProperty('betaVersion') ? "${project.betaVersion} Beta" : "3.7.10"
+            versionName project.findProperty('betaVersion') ? "${project.betaVersion} Beta" : "3.7.11"
         }
     }
 }
