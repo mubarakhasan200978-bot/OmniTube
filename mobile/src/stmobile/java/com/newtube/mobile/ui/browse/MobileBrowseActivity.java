@@ -421,7 +421,7 @@ public class MobileBrowseActivity extends MobileActivity
         setContentView(R.layout.activity_mobile_browse);
         underBars(findViewById(R.id.mobile_top_glass), PAD, KEEP); // MEETUBE(edge to edge): the pills sit below the status bar
         underBars(findViewById(R.id.mobile_you_top_fade), GROW, KEEP);
-        com.newtube.mobile.ui.common.LaunchSplash.play(this);
+        com.newtube.mobile.ui.common.LaunchSplash.play(this, savedInstanceState);
         MediaServiceManager.instance().addAccountListener(mAccountListener);
 
         registerBackHandler(this::handleBack);

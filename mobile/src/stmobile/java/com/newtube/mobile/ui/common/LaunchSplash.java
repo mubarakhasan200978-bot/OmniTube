@@ -2,8 +2,11 @@ package com.newtube.mobile.ui.common;
 
 import android.app.Activity;
 import android.content.Context;
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.graphics.drawable.Animatable;
+import android.os.Bundle;
+import android.provider.Settings;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 
@@ -30,6 +33,7 @@ public final class LaunchSplash {
     private static final long ALTERNATE_PLAY_MS = 480;
     private static final long FADE_MS = 180;
     private static boolean sPlayed;
+    private static boolean sLauncherEligible;
 
     private LaunchSplash() {
     }
@@ -40,6 +44,13 @@ public final class LaunchSplash {
 
     public static void setStyle(Context context, int style) {
         prefs(context).edit().putInt(STYLE, style).apply();
+    }
+
+    public static void setLauncherEligible(Intent intent, Bundle savedInstanceState) {
+        sLauncherEligible = savedInstanceState == null && intent != null
+                && Intent.ACTION_MAIN.equals(intent.getAction())
+                && intent.hasCategory(Intent.CATEGORY_LAUNCHER)
+                && intent.getData() == null && intent.getExtras() == null;
     }
 
     private static SharedPreferences prefs(Context context) {
@@ -57,8 +68,13 @@ public final class LaunchSplash {
         }
     }
 
-    public static void play(Activity activity) {
-        if (sPlayed) {
+    public static void play(Activity activity, Bundle savedInstanceState) {
+        boolean eligible = sLauncherEligible;
+        sLauncherEligible = false;
+        if (sPlayed || !eligible || savedInstanceState != null
+                || activity.isInPictureInPictureMode()
+                || Settings.Global.getFloat(activity.getContentResolver(),
+                        Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f) {
             return;
         }
         sPlayed = true;
@@ -66,8 +82,16 @@ public final class LaunchSplash {
         if (style == OFF) {
             return;
         }
+        if (style == GLASS_TILE) {
+            ViewGroup content = activity.findViewById(android.R.id.content);
+            OmniSplashOverlay overlay = new OmniSplashOverlay(activity);
+            content.addView(overlay, new ViewGroup.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+            overlay.start();
+            return;
+        }
         ImageView splash = new ImageView(activity);
-        splash.setBackgroundColor(ContextCompat.getColor(activity, R.color.omni_obsidian));
+        splash.setBackgroundColor(ContextCompat.getColor(activity, R.color.mobile_color_background));
         splash.setScaleType(ImageView.ScaleType.FIT_CENTER);
         splash.setImageResource(drawable(style));
         splash.setClickable(true); // nothing under it takes a tap before it is gone

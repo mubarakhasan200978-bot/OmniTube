@@ -19,6 +19,7 @@ public class SplashActivity extends MotherActivity implements SplashView {
                 "splash onCreate data=" + (getIntent() != null ? getIntent().getDataString() : null));
         mNewIntent = getIntent();
         com.newtube.mobile.ui.common.AppShortcuts.fromIntent(mNewIntent); // issue #378
+        com.newtube.mobile.ui.common.LaunchSplash.setLauncherEligible(mNewIntent, savedInstanceState);
 
         if (restorePictureInPictureIfLauncherIntent(mNewIntent)) {
             finish();
@@ -40,6 +41,7 @@ public class SplashActivity extends MotherActivity implements SplashView {
                 "splash onNewIntent data=" + (intent != null ? intent.getDataString() : null));
         mNewIntent = intent;
         com.newtube.mobile.ui.common.AppShortcuts.fromIntent(intent); // issue #378
+        com.newtube.mobile.ui.common.LaunchSplash.setLauncherEligible(intent, null);
 
         if (restorePictureInPictureIfLauncherIntent(intent)) {
             finish();
