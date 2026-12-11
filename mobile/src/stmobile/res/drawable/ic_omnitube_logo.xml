@@ -1,49 +1,24 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:aapt="http://schemas.android.com/aapt"
-    android:width="192dp"
+    android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="192"
+    android:viewportWidth="108"
     android:viewportHeight="108">
-    <group android:name="badge" android:pivotX="96" android:pivotY="54">
-        <path
-            android:name="badge_shape"
-            android:pathData="M26,4.5h140a18,18 0,0 1,18 18v63a18,18 0,0 1,-18 18h-140a18,18 0,0 1,-18 -18v-63a18,18 0,0 1,18 -18z">
-            <aapt:attr name="android:fillColor">
-                <gradient
-                    android:type="linear"
-                    android:startX="8"
-                    android:startY="54"
-                    android:endX="184"
-                    android:endY="54">
-                    <item android:color="#4F46E5" android:offset="0" />
-                    <item android:color="#9B2BCB" android:offset="0.52" />
-                    <item android:color="#E11D48" android:offset="1" />
-                </gradient>
-            </aapt:attr>
-        </path>
-        <path
-            android:name="badge_highlight"
-            android:fillColor="#00000000"
-            android:pathData="M26,6h140a16,16 0,0 1,16 16"
-            android:strokeColor="#99FFFFFF"
-            android:strokeLineCap="round"
-            android:strokeWidth="1.6" />
-    </group>
-    <group android:name="mark" android:pivotX="96" android:pivotY="54">
-        <path
-            android:name="ring"
-            android:fillColor="#FFFFFFFF"
-            android:fillType="evenOdd"
-            android:pathData="M96,31a23,23 0,1 0,0 46a23,23 0,1 0,0 -46M96,43a11,11 0,1 1,0 22a11,11 0,1 1,0 -22" />
-        <path
-            android:name="play"
-            android:fillColor="#FFFFFFFF"
-            android:pathData="M91,44.5a2,2 0,0 0,-3 1.73v15.54a2,2 0,0 0,3 1.73l14.25,-7.77a2,2 0,0 0,0 -3.46z" />
-    </group>
-    <group android:name="sheen">
-        <clip-path android:pathData="M26,4.5h140a18,18 0,0 1,18 18v63a18,18 0,0 1,-18 18h-140a18,18 0,0 1,-18 -18v-63a18,18 0,0 1,18 -18z" />
-        <path
-            android:fillColor="#16FFFFFF"
-            android:pathData="M8,4.5h176v24h-176z" />
-    </group>
+    <path
+        android:pathData="M30,36h48a8,8 0,0 1,8 8v20a8,8 0,0 1,-8 8h-48a8,8 0,0 1,-8 -8v-20a8,8 0,0 1,8 -8z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="22"
+                android:startY="54"
+                android:endX="86"
+                android:endY="54">
+                <item android:color="#4F46E5" android:offset="0" />
+                <item android:color="#E11D48" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M49,43.8a2.1,2.1 0,0 0,-3.15 1.82v16.76a2.1,2.1 0,0 0,3.15 1.82l14.5,-8.38a2.1,2.1 0,0 0,0 -3.64z" />
 </vector>

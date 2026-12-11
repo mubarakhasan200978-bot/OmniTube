@@ -12,7 +12,7 @@ import androidx.core.content.ContextCompat;
 import com.liskovsoft.smartyoutubetv2.tv.R;
 
 /**
- * MEETUBE(launch): the launch animation (one of the avd_splash_* drawables, picked in Settings >
+ * OmniTube launch animation (one of the avd_splash_* drawables, picked in Settings >
  * Customize theme > Launch animation), played over Home's first frame once per process. Not the
  * system splash's animated icon: vivo's launcher shows its own starting window and never plays it
  * (YouTube animates in-app the same way).
@@ -26,7 +26,8 @@ public final class LaunchSplash {
     public static final int RIPPLE = 5;
     private static final String PREFS = "launch_splash";
     private static final String STYLE = "style";
-    private static final long PLAY_MS = 480; // every avd_splash_*'s length
+    private static final long OMNITUBE_PLAY_MS = 450;
+    private static final long ALTERNATE_PLAY_MS = 480;
     private static final long FADE_MS = 180;
     private static boolean sPlayed;
 
@@ -46,6 +47,7 @@ public final class LaunchSplash {
     }
 
     private static int drawable(int style) {
+        if (style == GLASS_TILE) return R.drawable.avd_omnitube_splash;
         switch (style) {
             case GLASS_SHADOW: return R.drawable.avd_splash_shadow;
             case TRACE: return R.drawable.avd_splash_trace;
@@ -65,14 +67,15 @@ public final class LaunchSplash {
             return;
         }
         ImageView splash = new ImageView(activity);
-        splash.setBackgroundColor(ContextCompat.getColor(activity, R.color.mobile_color_background));
-        splash.setScaleType(ImageView.ScaleType.CENTER);
+        splash.setBackgroundColor(ContextCompat.getColor(activity, R.color.omni_obsidian));
+        splash.setScaleType(ImageView.ScaleType.FIT_CENTER);
         splash.setImageResource(drawable(style));
         splash.setClickable(true); // nothing under it takes a tap before it is gone
         ((ViewGroup) activity.getWindow().getDecorView()).addView(splash,
                 new ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         ((Animatable) splash.getDrawable()).start();
-        splash.animate().alpha(0f).setStartDelay(PLAY_MS).setDuration(FADE_MS).setInterpolator(Motion.STANDARD)
+        long playMs = style == GLASS_TILE ? OMNITUBE_PLAY_MS : ALTERNATE_PLAY_MS;
+        splash.animate().alpha(0f).setStartDelay(playMs).setDuration(FADE_MS).setInterpolator(Motion.STANDARD)
                 .withEndAction(() -> ((ViewGroup) splash.getParent()).removeView(splash));
     }
 }

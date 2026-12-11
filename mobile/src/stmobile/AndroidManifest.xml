@@ -137,7 +137,7 @@
 
         <!-- MEETUBE(app icon): Settings > Customization > App icon enables exactly one (AppIcon). -->
         <activity-alias
-            android:name="com.newtube.mobile.icon.Default"
+            android:name="com.newtube.mobile.icon.OmniTube"
             android:enabled="true"
             android:exported="true"
             android:icon="@mipmap/app_icon"
@@ -151,7 +151,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.Classic"
+            android:name="com.newtube.mobile.icon.OmniPulse"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_classic"
@@ -165,7 +165,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.Fantasy"
+            android:name="com.newtube.mobile.icon.CrimsonPro"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_fantasy"
@@ -179,7 +179,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.GlassHeart"
+            android:name="com.newtube.mobile.icon.LiquidFrost"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_glass_heart"
@@ -193,7 +193,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.Ruby"
+            android:name="com.newtube.mobile.icon.CyberSynth"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_ruby"
@@ -207,7 +207,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.Play"
+            android:name="com.newtube.mobile.icon.SolarFlare"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_play"
@@ -221,7 +221,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.PlayDark"
+            android:name="com.newtube.mobile.icon.EmeraldMatrix"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_play_dark"
@@ -235,7 +235,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.Blaze"
+            android:name="com.newtube.mobile.icon.TitaniumChrome"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_blaze"
@@ -250,7 +250,7 @@
         </activity-alias>
         <!-- MEETUBE(app icon): the icons above on the White, Red and Glass icon backgrounds (AppIcon). -->
         <activity-alias
-            android:name="com.newtube.mobile.icon.DefaultWhite"
+            android:name="com.newtube.mobile.icon.OmniTubeWhite"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_white"
@@ -263,7 +263,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.DefaultRed"
+            android:name="com.newtube.mobile.icon.OmniTubeRed"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_red"
@@ -276,7 +276,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.DefaultGlass"
+            android:name="com.newtube.mobile.icon.OmniTubeGlass"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_glass"
@@ -289,7 +289,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.ClassicWhite"
+            android:name="com.newtube.mobile.icon.OmniPulseWhite"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_classic_white"
@@ -302,7 +302,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.ClassicRed"
+            android:name="com.newtube.mobile.icon.OmniPulseRed"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_classic_red"
@@ -315,7 +315,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.ClassicGlass"
+            android:name="com.newtube.mobile.icon.OmniPulseGlass"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_classic_glass"
@@ -328,7 +328,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.FantasyWhite"
+            android:name="com.newtube.mobile.icon.CrimsonProWhite"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_fantasy_white"
@@ -341,7 +341,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.FantasyRed"
+            android:name="com.newtube.mobile.icon.CrimsonProRed"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_fantasy_red"
@@ -354,7 +354,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.FantasyGlass"
+            android:name="com.newtube.mobile.icon.CrimsonProGlass"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_fantasy_glass"
@@ -367,7 +367,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.GlassHeartWhite"
+            android:name="com.newtube.mobile.icon.LiquidFrostWhite"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_glass_heart_white"
@@ -380,7 +380,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.GlassHeartRed"
+            android:name="com.newtube.mobile.icon.LiquidFrostRed"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_glass_heart_red"
@@ -393,7 +393,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.GlassHeartGlass"
+            android:name="com.newtube.mobile.icon.LiquidFrostGlass"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_glass_heart_glass"
@@ -406,7 +406,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.RubyWhite"
+            android:name="com.newtube.mobile.icon.CyberSynthWhite"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_ruby_white"
@@ -419,7 +419,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.RubyRed"
+            android:name="com.newtube.mobile.icon.CyberSynthRed"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_ruby_red"
@@ -432,7 +432,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.RubyGlass"
+            android:name="com.newtube.mobile.icon.CyberSynthGlass"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_ruby_glass"
@@ -445,7 +445,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.PlayWhite"
+            android:name="com.newtube.mobile.icon.SolarFlareWhite"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_play_white"
@@ -458,7 +458,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.PlayRed"
+            android:name="com.newtube.mobile.icon.SolarFlareRed"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_play_red"
@@ -471,7 +471,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.PlayGlass"
+            android:name="com.newtube.mobile.icon.SolarFlareGlass"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_play_glass"
@@ -484,7 +484,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.PlayDarkWhite"
+            android:name="com.newtube.mobile.icon.EmeraldMatrixWhite"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_play_dark_white"
@@ -497,7 +497,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.PlayDarkRed"
+            android:name="com.newtube.mobile.icon.EmeraldMatrixRed"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_play_dark_red"
@@ -510,7 +510,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.PlayDarkGlass"
+            android:name="com.newtube.mobile.icon.EmeraldMatrixGlass"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_play_dark_glass"
@@ -523,7 +523,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.BlazeWhite"
+            android:name="com.newtube.mobile.icon.TitaniumChromeWhite"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_blaze_white"
@@ -536,7 +536,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.BlazeRed"
+            android:name="com.newtube.mobile.icon.TitaniumChromeRed"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_blaze_red"
@@ -549,7 +549,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.BlazeGlass"
+            android:name="com.newtube.mobile.icon.TitaniumChromeGlass"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_blaze_glass"
@@ -562,7 +562,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.Chrome"
+            android:name="com.newtube.mobile.icon.ArcticIce"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_chrome"
@@ -575,7 +575,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.RedCrt"
+            android:name="com.newtube.mobile.icon.MidnightVoid"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_red_crt"
@@ -588,7 +588,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.PixelPlay"
+            android:name="com.newtube.mobile.icon.RoyalGold"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_pixel_play"
@@ -601,7 +601,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.StarryNight"
+            android:name="com.newtube.mobile.icon.RetroArcade"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_starry_night"
@@ -614,7 +614,7 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="com.newtube.mobile.icon.ViceCity"
+            android:name="com.newtube.mobile.icon.NebulaAura"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/app_icon_gta_vi"

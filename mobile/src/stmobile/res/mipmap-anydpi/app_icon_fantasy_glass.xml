@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/icon_bg_glass" />
+    <item android:drawable="@drawable/icon_crimson_pro" />
+</layer-list>

@@ -17,7 +17,7 @@ import androidx.annotation.DrawableRes;
 import com.liskovsoft.smartyoutubetv2.tv.R;
 
 /**
- * MEETUBE(app icon): the launcher icon picked in Settings > Customization. Each icon is an
+ * OmniTube app icon selection. Each icon is an
  * {@code activity-alias} of SplashActivity (stmobile AndroidManifest, com.newtube.mobile.icon.*) and
  * exactly one is enabled. The in-app marks (Home's brand pill, the update sheet) follow the pick too;
  * the launch animation is the same for every icon (LaunchSplash). Only icons built into the APK can
@@ -31,40 +31,44 @@ import com.liskovsoft.smartyoutubetv2.tv.R;
  */
 public final class AppIcon {
     /**
-     * Alias names; the first is the default. The aliases keep their first names so a pick survives
-     * updates; Settings shows the icons' own names.
+     * Stable product identities used by the picker and launcher aliases.
      */
-    public static final String DEFAULT = "Default";
-    public static final String CLASSIC = "Classic";
-    public static final String FANTASY = "Fantasy";
-    public static final String GLASS_HEART = "GlassHeart";
-    public static final String RUBY = "Ruby";
-    public static final String PLAY = "Play";
-    public static final String PLAY_DARK = "PlayDark";
-    public static final String BLAZE = "Blaze";
-    public static final String CHROME = "Chrome";
-    public static final String RED_CRT = "RedCrt";
-    public static final String PIXEL_PLAY = "PixelPlay";
-    public static final String STARRY_NIGHT = "StarryNight";
-    public static final String VICE_CITY = "ViceCity";
-    private static final String[] ICONS = {DEFAULT, CLASSIC, FANTASY, GLASS_HEART, RUBY, PLAY, PLAY_DARK, BLAZE,
-            RED_CRT, CHROME, PIXEL_PLAY, STARRY_NIGHT, VICE_CITY};
+    public static final String DEFAULT = "OmniTube";
+    public static final String OMNI_PULSE = "OmniPulse";
+    public static final String CRIMSON_PRO = "CrimsonPro";
+    public static final String LIQUID_FROST = "LiquidFrost";
+    public static final String CYBER_SYNTH = "CyberSynth";
+    public static final String SOLAR_FLARE = "SolarFlare";
+    public static final String EMERALD_MATRIX = "EmeraldMatrix";
+    public static final String TITANIUM_CHROME = "TitaniumChrome";
+    public static final String MIDNIGHT_VOID = "MidnightVoid";
+    public static final String ARCTIC_ICE = "ArcticIce";
+    public static final String ROYAL_GOLD = "RoyalGold";
+    public static final String RETRO_ARCADE = "RetroArcade";
+    public static final String NEBULA_AURA = "NebulaAura";
+    private static final String[] ICONS = {DEFAULT, OMNI_PULSE, CRIMSON_PRO, LIQUID_FROST, CYBER_SYNTH,
+            SOLAR_FLARE, EMERALD_MATRIX, TITANIUM_CHROME, MIDNIGHT_VOID, ARCTIC_ICE, ROYAL_GOLD,
+            RETRO_ARCADE, NEBULA_AURA};
+    private static final String[] LEGACY_ICONS = {"Default", "Classic", "Fantasy", "GlassHeart", "Ruby",
+            "Play", "PlayDark", "Blaze", "RedCrt", "Chrome", "PixelPlay", "StarryNight", "ViceCity"};
     // Per icon, in ICONS' order: launcher icon.
-    private static final int[] LAUNCHERS = {R.mipmap.app_icon, R.mipmap.app_icon_classic, R.mipmap.app_icon_fantasy,
-            R.mipmap.app_icon_glass_heart, R.mipmap.app_icon_ruby, R.mipmap.app_icon_play,
-            R.mipmap.app_icon_play_dark, R.mipmap.app_icon_blaze, R.mipmap.app_icon_red_crt,
-            R.mipmap.app_icon_chrome, R.mipmap.app_icon_pixel_play, R.mipmap.app_icon_starry_night,
-            R.mipmap.app_icon_gta_vi};
-    private static final int[] MARKS = new int[ICONS.length];
-    /**
-     * Icon backgrounds, as alias suffixes; "" is Black, the default. Only the first {@link #PLAIN} icons
-     * float on a background (each has an alias per background, e.g. RubyWhite); the rest are full pictures.
-     */
+    private static final int[] LAUNCHERS = {
+            R.drawable.ic_omnitube_logo, R.drawable.icon_omni_pulse, R.drawable.icon_crimson_pro,
+            R.drawable.icon_liquid_frost, R.drawable.icon_cyber_synth, R.drawable.icon_solar_flare,
+            R.drawable.icon_emerald_matrix, R.drawable.icon_titanium_chrome, R.drawable.icon_midnight_void,
+            R.drawable.icon_arctic_ice, R.drawable.icon_royal_gold, R.drawable.icon_retro_arcade,
+            R.drawable.icon_nebula_aura};
+    private static final int[] MARKS = {
+            R.drawable.ic_omnitube_logo, R.drawable.icon_omni_pulse, R.drawable.icon_crimson_pro,
+            R.drawable.icon_liquid_frost, R.drawable.icon_cyber_synth, R.drawable.icon_solar_flare,
+            R.drawable.icon_emerald_matrix, R.drawable.icon_titanium_chrome, R.drawable.icon_midnight_void,
+            R.drawable.icon_arctic_ice, R.drawable.icon_royal_gold, R.drawable.icon_retro_arcade,
+            R.drawable.icon_nebula_aura};
+    /** Optional launcher background treatments, retained for the first eight icon themes. */
     public static final String[] BACKGROUNDS = {"", "White", "Red", "Glass"};
     private static final int PLAIN = 8;
     private static final String[] ALIASES = new String[ICONS.length + PLAIN * (BACKGROUNDS.length - 1)];
     static {
-        java.util.Arrays.fill(MARKS, R.drawable.ic_omnitube_logo);
         int n = 0;
         for (String icon : ICONS) {
             ALIASES[n++] = icon;
@@ -92,7 +96,14 @@ public final class AppIcon {
 
     private static String currentAlias(Context context) {
         String pending = prefs(context).getString(KEY_PENDING, null);
-        return pending != null ? pending : enabled(context);
+        if (pending == null) {
+            return enabled(context);
+        }
+        String normalized = normalizeAlias(pending);
+        if (!pending.equals(normalized)) {
+            prefs(context).edit().putString(KEY_PENDING, normalized).apply();
+        }
+        return normalized;
     }
 
     /** The picked icon background, one of {@link #BACKGROUNDS}. */
@@ -106,23 +117,16 @@ public final class AppIcon {
         setAlias(context, alias(current(context), background));
     }
 
-    /** False for the full-picture icons, which have no background to change. */
+    /** Whether the selected theme supports alternate launcher backgrounds. */
     public static boolean hasBackground(Context context) {
         return index(current(context)) < PLAIN;
     }
 
-    /** The picked icon as a launcher (adaptive) icon. */
+    /** The selected icon artwork for previews and task descriptions. */
     @DrawableRes
     public static int launcherIcon(Context context) {
         String alias = currentAlias(context);
-        String bg = alias.substring(base(alias).length());
-        int base = launcherIcon(base(alias));
-        if (bg.isEmpty()) {
-            return base;
-        }
-        Context app = context.getApplicationContext();
-        return app.getResources().getIdentifier(app.getResources().getResourceEntryName(base) + "_"
-                + bg.toLowerCase(java.util.Locale.ROOT), "mipmap", app.getPackageName());
+        return launcherIcon(base(alias));
     }
 
     @DrawableRes
@@ -150,7 +154,7 @@ public final class AppIcon {
     }
 
     public static void set(Context context, String icon) {
-        setAlias(context, alias(icon, background(context)));
+        setAlias(context, alias(normalizeIcon(icon), background(context)));
     }
 
     private static void setAlias(Context context, String icon) {
@@ -226,11 +230,12 @@ public final class AppIcon {
 
     /** True for one of the built-in icons (an imported settings file names one). */
     public static boolean exists(String icon) {
-        return java.util.Arrays.asList(ICONS).contains(icon);
+        return java.util.Arrays.asList(ICONS).contains(normalizeIcon(icon));
     }
 
     /** {@code icon}'s place in ICONS; an unknown name (a pick from a later version) is the default. */
     private static int index(String icon) {
+        icon = normalizeIcon(icon);
         for (int i = 0; i < ICONS.length; i++) {
             if (ICONS[i].equals(icon)) {
                 return i;
@@ -239,13 +244,15 @@ public final class AppIcon {
         return 0;
     }
 
-    /** {@code icon}'s alias on {@code background}; a full-picture icon has only its own. */
+    /** {@code icon}'s alias on {@code background}, when that theme supports background variants. */
     private static String alias(String icon, String background) {
+        icon = normalizeIcon(icon);
         return index(icon) < PLAIN && exists(icon) ? icon + background : icon;
     }
 
     /** The icon an alias shows, without its background suffix. */
     private static String base(String alias) {
+        alias = normalizeAlias(alias);
         for (int b = 1; b < BACKGROUNDS.length; b++) {
             String rest = alias.endsWith(BACKGROUNDS[b])
                     ? alias.substring(0, alias.length() - BACKGROUNDS[b].length()) : null;
@@ -254,6 +261,35 @@ public final class AppIcon {
             }
         }
         return alias;
+    }
+
+    private static String normalizeIcon(String icon) {
+        if (icon == null) {
+            return DEFAULT;
+        }
+        for (int i = 0; i < LEGACY_ICONS.length; i++) {
+            if (LEGACY_ICONS[i].equals(icon)) {
+                return ICONS[i];
+            }
+        }
+        return icon;
+    }
+
+    private static String normalizeAlias(String alias) {
+        if (alias == null) {
+            return DEFAULT;
+        }
+        for (int b = 1; b < BACKGROUNDS.length; b++) {
+            String suffix = BACKGROUNDS[b];
+            if (alias.endsWith(suffix)) {
+                String base = alias.substring(0, alias.length() - suffix.length());
+                String normalized = normalizeIcon(base);
+                if (!normalized.equals(base)) {
+                    return normalized + suffix;
+                }
+            }
+        }
+        return normalizeIcon(alias);
     }
 
     private static String enabled(Context context) {

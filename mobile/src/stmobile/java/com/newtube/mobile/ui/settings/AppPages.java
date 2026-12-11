@@ -153,24 +153,24 @@ final class AppPages {
 
         // MEETUBE(app icon): the launcher may take a few seconds to redraw it.
         rows.add(Tiles.ofFirst(SettingsRow.<String>choice(context.getString(R.string.mobile_settings_app_icon))
-                .option(context.getString(R.string.mobile_app_icon_default), R.mipmap.app_icon,
+                .option(context.getString(R.string.mobile_app_icon_default), R.drawable.ic_omnitube_logo,
                         com.newtube.mobile.ui.common.AppIcon.DEFAULT)
-                .option(context.getString(R.string.mobile_app_icon_classic), R.mipmap.app_icon_classic,
-                        com.newtube.mobile.ui.common.AppIcon.CLASSIC)
-                .option(context.getString(R.string.mobile_app_icon_fantasy), R.mipmap.app_icon_fantasy,
-                        com.newtube.mobile.ui.common.AppIcon.FANTASY)
-                .option(context.getString(R.string.mobile_app_icon_glass_heart), R.mipmap.app_icon_glass_heart,
-                        com.newtube.mobile.ui.common.AppIcon.GLASS_HEART)
-                .option(context.getString(R.string.mobile_app_icon_ruby), R.mipmap.app_icon_ruby, AppIcon.RUBY)
-                .option(context.getString(R.string.mobile_app_icon_play), R.mipmap.app_icon_play, AppIcon.PLAY)
-                .option(context.getString(R.string.mobile_app_icon_play_dark), R.mipmap.app_icon_play_dark, AppIcon.PLAY_DARK)
-                .option(context.getString(R.string.mobile_app_icon_blaze), R.mipmap.app_icon_blaze, AppIcon.BLAZE)
-                .option(context.getString(R.string.mobile_app_icon_red_crt), R.mipmap.app_icon_red_crt, AppIcon.RED_CRT)
-                .option(context.getString(R.string.mobile_app_icon_chrome), R.mipmap.app_icon_chrome, AppIcon.CHROME)
-                .option(context.getString(R.string.mobile_app_icon_pixel_play), R.mipmap.app_icon_pixel_play, AppIcon.PIXEL_PLAY)
-                .option(context.getString(R.string.mobile_app_icon_starry_night), R.mipmap.app_icon_starry_night,
-                        AppIcon.STARRY_NIGHT)
-                .option(context.getString(R.string.mobile_app_icon_gta_vi), R.mipmap.app_icon_gta_vi, AppIcon.VICE_CITY)
+                .option(context.getString(R.string.mobile_app_icon_omni_pulse), R.drawable.icon_omni_pulse,
+                        com.newtube.mobile.ui.common.AppIcon.OMNI_PULSE)
+                .option(context.getString(R.string.mobile_app_icon_crimson_pro), R.drawable.icon_crimson_pro,
+                        com.newtube.mobile.ui.common.AppIcon.CRIMSON_PRO)
+                .option(context.getString(R.string.mobile_app_icon_liquid_frost), R.drawable.icon_liquid_frost,
+                        com.newtube.mobile.ui.common.AppIcon.LIQUID_FROST)
+                .option(context.getString(R.string.mobile_app_icon_cyber_synth), R.drawable.icon_cyber_synth, AppIcon.CYBER_SYNTH)
+                .option(context.getString(R.string.mobile_app_icon_solar_flare), R.drawable.icon_solar_flare, AppIcon.SOLAR_FLARE)
+                .option(context.getString(R.string.mobile_app_icon_emerald_matrix), R.drawable.icon_emerald_matrix, AppIcon.EMERALD_MATRIX)
+                .option(context.getString(R.string.mobile_app_icon_titanium_chrome), R.drawable.icon_titanium_chrome, AppIcon.TITANIUM_CHROME)
+                .option(context.getString(R.string.mobile_app_icon_midnight_void), R.drawable.icon_midnight_void, AppIcon.MIDNIGHT_VOID)
+                .option(context.getString(R.string.mobile_app_icon_arctic_ice), R.drawable.icon_arctic_ice, AppIcon.ARCTIC_ICE)
+                .option(context.getString(R.string.mobile_app_icon_royal_gold), R.drawable.icon_royal_gold, AppIcon.ROYAL_GOLD)
+                .option(context.getString(R.string.mobile_app_icon_retro_arcade), R.drawable.icon_retro_arcade,
+                        AppIcon.RETRO_ARCADE)
+                .option(context.getString(R.string.mobile_app_icon_nebula_aura), R.drawable.icon_nebula_aura, AppIcon.NEBULA_AURA)
                 .bind(() -> AppIcon.current(context), icon -> AppIcon.set(context, icon)),
                 88, 8,
                 Tiles.ICON, Tiles.ICON, Tiles.ICON, Tiles.ICON, Tiles.ICON, Tiles.ICON, Tiles.ICON, Tiles.ICON,
@@ -249,7 +249,7 @@ final class AppPages {
 
         // MEETUBE(launch): the animation played as the app opens.
         rows.add(Tiles.of(SettingsRow.<Integer>choice(context.getString(R.string.mobile_settings_launch_animation))
-                .option(context.getString(R.string.mobile_launch_glass_tile), context.getString(R.string.mobile_launch_glass_tile_desc), R.drawable.avd_splash_glass, com.newtube.mobile.ui.common.LaunchSplash.GLASS_TILE)
+                .option(context.getString(R.string.mobile_launch_glass_tile), context.getString(R.string.mobile_launch_glass_tile_desc), R.drawable.avd_omnitube_splash, com.newtube.mobile.ui.common.LaunchSplash.GLASS_TILE)
                 .option(context.getString(R.string.mobile_launch_glass_shadow), context.getString(R.string.mobile_launch_glass_shadow_desc), R.drawable.avd_splash_shadow, com.newtube.mobile.ui.common.LaunchSplash.GLASS_SHADOW)
                 .option(context.getString(R.string.mobile_launch_trace), context.getString(R.string.mobile_launch_trace_desc), R.drawable.avd_splash_trace, com.newtube.mobile.ui.common.LaunchSplash.TRACE)
                 .option(context.getString(R.string.mobile_launch_pill), context.getString(R.string.mobile_launch_pill_desc), R.drawable.avd_splash_pill, com.newtube.mobile.ui.common.LaunchSplash.PILL)

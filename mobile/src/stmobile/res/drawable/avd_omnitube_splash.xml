@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="108dp"
+            android:height="108dp"
+            android:viewportWidth="108"
+            android:viewportHeight="108">
+            <!-- The 22dp horizontal and 36dp vertical insets leave a true 64:36 badge. -->
+            <group
+                android:name="badge"
+                android:pivotX="54"
+                android:pivotY="54"
+                android:scaleX="0.82"
+                android:scaleY="0.82">
+                <path
+                    android:name="badge_shape"
+                    android:pathData="M30,36h48a8,8 0,0 1,8 8v20a8,8 0,0 1,-8 8h-48a8,8 0,0 1,-8 -8v-20a8,8 0,0 1,8 -8z">
+                    <aapt:attr name="android:fillColor">
+                        <gradient android:type="linear" android:startX="22" android:startY="54" android:endX="86" android:endY="54">
+                            <item android:color="#4F46E5" android:offset="0" />
+                            <item android:color="#E11D48" android:offset="1" />
+                        </gradient>
+                    </aapt:attr>
+                </path>
+            </group>
+            <group
+                android:name="play"
+                android:pivotX="54"
+                android:pivotY="54"
+                android:scaleX="0.72"
+                android:scaleY="0.72"
+                android:translateY="2">
+                <path
+                    android:name="play_mark"
+                    android:fillColor="#FFFFFFFF"
+                    android:pathData="M50,46.4a1.6,1.6 0,0 0,-2.4 1.39v12.42a1.6,1.6 0,0 0,2.4 1.39l10.75,-6.21a1.6,1.6 0,0 0,0 -2.78z" />
+            </group>
+            <path
+                android:name="glow"
+                android:fillAlpha="0.15"
+                android:fillColor="#66FFFFFF"
+                android:pathData="M50,46.4a1.6,1.6 0,0 0,-2.4 1.39v12.42a1.6,1.6 0,0 0,2.4 1.39l10.75,-6.21a1.6,1.6 0,0 0,0 -2.78z" />
+        </vector>
+    </aapt:attr>
+    <target android:name="badge">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:duration="450"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleX"
+                    android:valueFrom="0.82"
+                    android:valueTo="1" />
+                <objectAnimator
+                    android:duration="450"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleY"
+                    android:valueFrom="0.82"
+                    android:valueTo="1" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="play">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:duration="320"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleX"
+                    android:startOffset="50"
+                    android:valueFrom="0.72"
+                    android:valueTo="1" />
+                <objectAnimator
+                    android:duration="320"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleY"
+                    android:startOffset="50"
+                    android:valueFrom="0.72"
+                    android:valueTo="1" />
+                <objectAnimator
+                    android:duration="320"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="translateY"
+                    android:startOffset="50"
+                    android:valueFrom="2"
+                    android:valueTo="0" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="glow">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="190"
+                android:interpolator="@android:interpolator/accelerate_decelerate"
+                android:propertyName="fillAlpha"
+                android:repeatCount="1"
+                android:repeatMode="reverse"
+                android:startOffset="70"
+                android:valueFrom="0.15"
+                android:valueTo="0.65" />
+        </aapt:attr>
+    </target>
+</animated-vector>

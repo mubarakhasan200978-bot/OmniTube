@@ -801,7 +801,7 @@
     <string name="mobile_about_credit_vi">Vietnamese translation and changelog (#315)</string>
     <string name="mobile_about_credit_signin">Web account sign-in fix for regions YouTube refuses (#422)</string>
     <string name="mobile_about_credit_storage">Smaller caches on phones low on storage or memory (#434)</string>
-    <string name="mobile_about_credit_icons">Red CRT, Chrome Play, Pixel Play, Starry Night and GTA VI app icons (#193)</string>
+    <string name="mobile_about_credit_icons">Earlier app icon concepts (#193)</string>
     <string name="mobile_about_credit_meetube">MeeTube: the GPL-3.0 source project this app is based on</string>
     <string name="mobile_about_credit_smarttube">SmartTube: the player and YouTube backend</string>
     <string name="mobile_about_credit_newtube">NewTube: the phone app lineage</string>

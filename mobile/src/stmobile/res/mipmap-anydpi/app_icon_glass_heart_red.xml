@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/icon_bg_red" />
+    <item android:drawable="@drawable/icon_liquid_frost" />
+</layer-list>
