@@ -25,7 +25,7 @@ import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-REPO = "mubarakhasan200978-bot/OmniTube"
+REPO = "https://github.com/mubarakhasan200978-bot/OmniTube"
 # x86_64 and anything else get the universal APK (arm64-v8a + armeabi-v7a), the README's "not sure"
 # file: x86_64 devices run it through ARM translation. One without translation had no release APK
 # to install in the first place (the x86 one runs only where 32-bit x86 is also supported).
@@ -170,7 +170,7 @@ def main():
         sys.exit(f"build.gradle has no versionCode {version_code(name)} for versionName {name}")
 
     dist = pathlib.Path(args.dist)
-    base = f"https://github.com/{REPO}/releases/download/{args.tag}"
+    base = f"{REPO}/releases/download/{args.tag}"
     package = {}
     for abi in ABIS:
         apk = f"OmniTube_{name}_{abi}.apk"

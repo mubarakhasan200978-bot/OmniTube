@@ -1,26 +1,340 @@
 {
   "package": {
     "downloadUrlList_arm64-v8a": [
-      "https://github.com/yashoncode/meetube/releases/download/v3.7.9/OmniTube_3.7.9_arm64-v8a.apk"
+      "https://github.com/mubarakhasan200978-bot/OmniTube/releases/download/v3.7.9/OmniTube_3.7.9_arm64-v8a.apk"
     ],
     "downloadSize_arm64-v8a": 35456037,
     "downloadUrlList_armeabi-v7a": [
-      "https://github.com/yashoncode/meetube/releases/download/v3.7.9/OmniTube_3.7.9_armeabi-v7a.apk"
+      "https://github.com/mubarakhasan200978-bot/OmniTube/releases/download/v3.7.9/OmniTube_3.7.9_armeabi-v7a.apk"
     ],
     "downloadSize_armeabi-v7a": 33434563,
     "downloadUrlList_x86": [
-      "https://github.com/yashoncode/meetube/releases/download/v3.7.9/OmniTube_3.7.9_x86.apk"
+      "https://github.com/mubarakhasan200978-bot/OmniTube/releases/download/v3.7.9/OmniTube_3.7.9_x86.apk"
     ],
     "downloadSize_x86": 35879063,
     "downloadUrlList": [
-      "https://github.com/yashoncode/meetube/releases/download/v3.7.9/OmniTube_3.7.9_universal.apk"
+      "https://github.com/mubarakhasan200978-bot/OmniTube/releases/download/v3.7.9/OmniTube_3.7.9_universal.apk"
     ],
     "downloadSize": 47707772
   },
   "3.7.9": {
     "versionCode": 30709,
     "changelog": [
-      "OmniTube updates: automatic checks and update downloads now use this project's GitHub Releases and ABI-specific APK assets."
+      "OmniTube updates",
+      "Thank you for using OmniTube."
+    ],
+    "changelog_ar": [
+      "تحديثات أومني تيوب",
+      "شكرًا لك على استخدام OmniTube."
+    ],
+    "changelog_es": [
+      "Actualizaciones de OmniTube",
+      "Gracias por usar OmniTube."
+    ],
+    "changelog_pl": [
+      "Aktualizacje OmniTube’a",
+      "Dziękujemy za korzystanie z OmniTube."
+    ],
+    "changelog_pt": [
+      "Atualizações do OmniTube",
+      "Obrigado por usar o OmniTube."
+    ],
+    "changelog_ro": [
+      "Actualizări OmniTube",
+      "Vă mulțumim că folosiți OmniTube."
+    ],
+    "changelog_ru": [
+      "Обновления OmniTube",
+      "Благодарим вас за использование OmniTube."
+    ],
+    "changelog_tr": [
+      "OmniTube güncellemeleri",
+      "OmniTube'u kullandığınız için teşekkür ederiz."
+    ],
+    "changelog_vi": [
+      "Cập nhật OmniTube",
+      "Cảm ơn bạn đã sử dụng OmniTube."
+    ],
+    "changelog_zh": [
+      "OmniTube 更新",
+      "感谢您使用 OmniTube。"
+    ],
+    "changelog_zh-TW": [
+      "OmniTube 更新",
+      "感謝您使用 OmniTube。"
+    ]
+  },
+  "3.7.8": {
+    "versionCode": 30708,
+    "changelog": [
+      "Smoother Shorts",
+      "Preferred codec",
+      "Mini player look",
+      "Spatial sound for videos",
+      "Shorts PiP without background play",
+      "Bar that folds"
+    ],
+    "changelog_ar": [
+      "السراويل أكثر سلاسة",
+      "برنامج الترميز المفضل",
+      "نظرة لاعب صغير",
+      "الصوت المكاني لمقاطع الفيديو",
+      "Shorts PiP بدون تشغيل في الخلفية",
+      "شريط قابل للطي"
+    ],
+    "changelog_es": [
+      "Pantalones cortos más suaves",
+      "Códec preferido",
+      "Aspecto del minirreproductor",
+      "Sonido espacial para vídeos",
+      "Cortos PiP sin reproducción en segundo plano",
+      "Barra que se pliega"
+    ],
+    "changelog_pl": [
+      "Gładsze szorty",
+      "Preferowany kodek",
+      "Wygląd miniodtwarzacza",
+      "Dźwięk przestrzenny w filmach",
+      "Shorty PiP bez odtwarzania w tle",
+      "Pasek, który się składa"
+    ],
+    "changelog_pt": [
+      "Shorts mais suaves",
+      "Codec preferido",
+      "Aparência de miniplayer",
+      "Som espacial para vídeos",
+      "Shorts PiP sem reprodução em segundo plano",
+      "Barra que dobra"
+    ],
+    "changelog_ro": [
+      "Pantaloni scurți mai netezi",
+      "Codec preferat",
+      "Aspect de mini player",
+      "Sunet spațial pentru videoclipuri",
+      "Shorts PiP fără redare în fundal",
+      "Bara care se pliază"
+    ],
+    "changelog_ru": [
+      "Гладкие шорты",
+      "Предпочитаемый кодек",
+      "Внешний вид мини-плеера",
+      "Пространственный звук для видео",
+      "Shorts PiP без фонового воспроизведения",
+      "Бар, который складывается"
+    ],
+    "changelog_tr": [
+      "Daha Pürüzsüz Şort",
+      "Tercih edilen kodlayıcı",
+      "Mini oynatıcı görünümü",
+      "Videolar için uzaysal ses",
+      "Arka planda oynatma olmadan Shorts PiP",
+      "Katlanabilen çubuk"
+    ],
+    "changelog_vi": [
+      "Quần short mượt mà hơn",
+      "Bộ giải mã ưa thích",
+      "Giao diện máy nghe nhạc mini",
+      "Âm thanh không gian cho video",
+      "PiP ngắn không có tính năng phát trong nền",
+      "Thanh gấp"
+    ],
+    "changelog_zh": [
+      "更光滑的短裤",
+      "首选编解码器",
+      "迷你播放器外观",
+      "视频的空间音效",
+      "无背景播放的 Short PiP",
+      "可折叠的酒吧"
+    ],
+    "changelog_zh-TW": [
+      "更光滑的短褲",
+      "首選編解碼器",
+      "迷你播放器外觀",
+      "影片的空間音效",
+      "無背景播放的 Short PiP",
+      "可折疊的酒吧"
+    ]
+  },
+  "3.7.5": {
+    "versionCode": 30705,
+    "changelog": [
+      "Offline mode by itself",
+      "Smart Offline",
+      "SponsorBlock offline",
+      "Your YouTube Recap",
+      "Background effect",
+      "Sharp seek preview"
+    ],
+    "changelog_ar": [
+      "وضع غير متصل بالشبكة في حد ذاته",
+      "الذكية غير متصل",
+      "SponsorBlock غير متصل",
+      "ملخص يوتيوب الخاص بك",
+      "تأثير الخلفية",
+      "معاينة حادة تسعى"
+    ],
+    "changelog_es": [
+      "Modo sin conexión por sí solo",
+      "Inteligente sin conexión",
+      "PatrocinadorBloque sin conexión",
+      "Tu resumen de YouTube",
+      "Efecto de fondo",
+      "Vista previa de búsqueda nítida"
+    ],
+    "changelog_pl": [
+      "Sam tryb offline",
+      "Inteligentny w trybie offline",
+      "SponsorBlokuj offline",
+      "Twoje podsumowanie YouTube",
+      "Efekt tła",
+      "Ostry podgląd wyszukiwania"
+    ],
+    "changelog_pt": [
+      "Modo offline por si só",
+      "Inteligente off-line",
+      "PatrocinadorBlock off-line",
+      "Sua recapitulação do YouTube",
+      "Efeito de fundo",
+      "Visualização de busca nítida"
+    ],
+    "changelog_ro": [
+      "Modul offline singur",
+      "Offline inteligent",
+      "SponsorBlock offline",
+      "Rezumatul dvs. YouTube",
+      "Efect de fundal",
+      "Previzualizare de căutare ascuțită"
+    ],
+    "changelog_ru": [
+      "Автономный режим сам по себе",
+      "Умный оффлайн",
+      "СпонсорБлок оффлайн",
+      "Ваше резюме на YouTube",
+      "Фоновый эффект",
+      "Предварительный просмотр резкого поиска"
+    ],
+    "changelog_tr": [
+      "Tek başına çevrimdışı mod",
+      "Akıllı Çevrimdışı",
+      "SponsorBlock çevrimdışı",
+      "YouTube Özetiniz",
+      "Arka plan efekti",
+      "Keskin arama önizlemesi"
+    ],
+    "changelog_vi": [
+      "Chế độ ngoại tuyến của chính nó",
+      "Ngoại tuyến thông minh",
+      "Nhà tài trợChặn ngoại tuyến",
+      "Bản tóm tắt YouTube của bạn",
+      "Hiệu ứng nền",
+      "Xem trước tìm kiếm sắc nét"
+    ],
+    "changelog_zh": [
+      "离线模式本身",
+      "智能离线",
+      "赞助块离线",
+      "您的 YouTube 回顾",
+      "背景效果",
+      "锐利搜索预览"
+    ],
+    "changelog_zh-TW": [
+      "離線模式本身",
+      "智慧離線",
+      "贊助塊離線",
+      "您的 YouTube 回顧",
+      "背景效果",
+      "銳利搜尋預覽"
+    ]
+  },
+  "3.7.2": {
+    "versionCode": 30702,
+    "changelog": [
+      "Shorts with the nav bar",
+      "MeeTune Reels",
+      "Open in MeeTune",
+      "Report a bug or an idea from the app",
+      "Word by word lyrics",
+      "Slowed + reverb"
+    ],
+    "changelog_ar": [
+      "السراويل مع شريط التنقل",
+      "MeeTune بكرات",
+      "مفتوح في MeeTune",
+      "الإبلاغ عن خطأ أو فكرة من التطبيق",
+      "كلمة بكلمة كلمات",
+      "تباطأ + تردد"
+    ],
+    "changelog_es": [
+      "Pantalones cortos con la barra de navegación.",
+      "MeeTune carretes",
+      "Abierto en MeeTune",
+      "Informar un error o una idea desde la aplicación",
+      "Letra palabra por palabra",
+      "Ralentizado + reverberación"
+    ],
+    "changelog_pl": [
+      "Spodenki z paskiem nawigacyjnym",
+      "MeeTune Rolki",
+      "Otwórz w MeeTune",
+      "Zgłoś błąd lub pomysł z aplikacji",
+      "Tekst słowa po słowie",
+      "Zwolnione + pogłos"
+    ],
+    "changelog_pt": [
+      "Shorts com barra de navegação",
+      "MeeTune Momentos",
+      "Aberto em MeeTune",
+      "Relate um bug ou uma ideia do aplicativo",
+      "Letra palavra por palavra",
+      "Lento + reverberação"
+    ],
+    "changelog_ro": [
+      "Pantaloni scurți cu bara de navigare",
+      "MeeTune Mulinete",
+      "Deschide în MeeTune",
+      "Raportați o eroare sau o idee din aplicație",
+      "Versuri cuvânt cu cuvânt",
+      "Încetinit + reverb"
+    ],
+    "changelog_ru": [
+      "Шорты с навигационной панелью",
+      "MeeTune Барабаны",
+      "Открыто в MeeTune",
+      "Сообщите об ошибке или идее из приложения",
+      "Текст песни слово за словом",
+      "Замедленное + реверберация"
+    ],
+    "changelog_tr": [
+      "Gezinme çubuğu olan şortlar",
+      "MeeTune Makaralar",
+      "MeeTune tarihinde aç",
+      "Uygulamadaki bir hatayı veya fikri bildirin",
+      "Kelime kelime şarkı sözleri",
+      "Yavaşlatılmış + yankı"
+    ],
+    "changelog_vi": [
+      "Quần short có thanh điều hướng",
+      "MeeTune cuộn phim",
+      "Mở cửa vào MeeTune",
+      "Báo cáo lỗi hoặc ý tưởng từ ứng dụng",
+      "Lời bài hát từng chữ",
+      "Làm chậm + hồi âm"
+    ],
+    "changelog_zh": [
+      "带导航栏的短裤",
+      "MeeTune 卷轴",
+      "于 MeeTune 开业",
+      "报告应用程序中的错误或想法",
+      "逐字逐句歌词",
+      "减速+混响"
+    ],
+    "changelog_zh-TW": [
+      "帶導航欄的短褲",
+      "MeeTune 捲軸",
+      "於 MeeTune 開業",
+      "報告應用程式中的錯誤或想法",
+      "逐字逐句歌詞",
+      "減速+混響"
     ]
   }
 }
