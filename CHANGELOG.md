@@ -10,6 +10,7 @@ Every MeeTube release, newest first.<br>
 
 | Version | Released | Highlights |
 | :-- | :-- | :-- |
+| [**3.7.9**](#379) | 2026-12-11 | OmniTube updater |
 | [**3.7.8** HotCake](#378-hotcake) | 2026-12-10 | Smooth |
 | [**3.7.5** Saffron](#375-saffron) | 2026-12-09 | Offline |
 | [**3.7.2** Snow](#372-snow) | 2026-12-07 | Frosty |
@@ -59,6 +60,13 @@ Every MeeTube release, newest first.<br>
 | [**1.5.0**](#150) | 2026-10-07 | Shorts |
 | [**1.0.0**](#100) | 2026-10-07 | Floating Glass |
 
+
+## 3.7.9
+
+> **OmniTube updater**<br>
+> 📅 2026-12-11
+
+- **OmniTube updates:** automatic checks and update downloads now use this project's GitHub Releases and ABI-specific APK assets.
 
 ## 3.7.8 HotCake
 
