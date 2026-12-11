@@ -106,7 +106,7 @@ Save videos up to **4K** in any folder you pick, fast over several connections a
 
 ## Download
 
-Get the APK for your phone from [Releases](https://github.com/yashoncode/meetube/releases/latest):
+Get the APK for your phone from [OmniTube Releases](https://github.com/mubarakhasan200978-bot/OmniTube/releases/latest):
 
 | Your device | File |
 |:--|:--|
@@ -116,7 +116,7 @@ Get the APK for your phone from [Releases](https://github.com/yashoncode/meetube
 
 Android 7.0 or later.
 
-Every release is built and signed in public by [GitHub Actions](https://github.com/yashoncode/meetube/actions/workflows/release.yml) from this repository's source, so you can see exactly how each APK was made.
+APK files are attached to each GitHub Release. See the release notes for the files and build details.
 
 ## OmniTube TV
 
@@ -147,7 +147,7 @@ The glass implementation is `mobile/src/stmobile/java/com/newtube/mobile/ui/comm
 
 ## Credits
 
-Big thanks to OmniTube by [@yashoncode](https://github.com/yashoncode), [SmartTube](https://github.com/yuliskov/SmartTube) by [@yuliskov](https://github.com/yuliskov), and [NewTube](https://github.com/aleixrodriala/newtube) by [@aleixrodriala](https://github.com/aleixrodriala). Their open-source work made this app possible.
+Big thanks to MeeTube by [@yashoncode](https://github.com/yashoncode), [SmartTube](https://github.com/yuliskov/SmartTube) by [@yuliskov](https://github.com/yuliskov), and [NewTube](https://github.com/aleixrodriala/newtube) by [@aleixrodriala](https://github.com/aleixrodriala). Their open-source work made this app possible.
 
 Headphone correction uses the profiles from [AutoEq](https://github.com/jaakkopasanen/AutoEq) by [@jaakkopasanen](https://github.com/jaakkopasanen).
 
